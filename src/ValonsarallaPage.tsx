@@ -28,7 +28,7 @@ export default function ValonsarallaPage() {
             <p>Asiakasprojekti, jossa yhdistyvät verkkosivuston kehitys, hakukoneoptimointi, tekoälyhaut ja data-analytiikka.</p>
             <p className="case-technologies">Astro · TypeScript · Python · SEO · GEO · AEO · Power BI · Cloudflare Pages</p>
             <h3>Projektin tavoite</h3>
-            <p>Rakensin Huittisissa ja Satakunnassa toimivalle valokuvaajalle verkkosivuston, jonka löydettävyyttä voidaan kehittää sekä perinteisissä hakukoneissa että tekoälypohjaisissa hakupalveluissa.</p>
+            <p>Rakensin Huittisissa ja Satakunnassa toimivalle valokuvaajalle verkkosivuston, jonka löydettävyyttä voidaan kehittää perinteisien hakukoneiden lisäksi tekoälypohjaisissa hakupalveluissa.</p>
             <p>Tavoitteena oli tehdä ratkaisuja kilpailija- ja hakudatan perusteella, valmistella tekninen SEO sekä dokumentoida lähtötilanne ennen varsinaista julkaisua.</p>
           </div>
           <div className="case-example">
@@ -41,10 +41,10 @@ export default function ValonsarallaPage() {
           <div className="case-architecture">
             <h3>Tekninen toteutus</h3>
             <div className="valonsaralla-methods">
-              <div><h4>01 / Kilpailija- ja avainsana-analyysi</h4><p>Analysoin kilpailijoiden HTML-sivuja ja kuva-URL-osoitteita sekä kartoitin avainsanoja ja kysymysaiheita sivuston sisältörakenteen tueksi.</p></div>
-              <div><h4>02 / Web-kehitys ja tekninen SEO</h4><p>Toteutin Astro-pohjaisen sivuston, palvelukohtaiset sivut, metatiedot, JSON-LD-rakenteisen datan sekä robots.txt- ja sitemap.xml-toteutukset. Julkaisutila ohjaa indeksointia ja analytiikan käyttöönottoa.</p></div>
-              <div><h4>03 / GEO &amp; AEO</h4><p>Dokumentoin tekoälyhakujen lähtötilanteen ChatGPT Searchissa ja Google AI Modessa. Tarkastelin brändin mainintoja, suosituksia, lähdeviittauksia ja vastausten paikkansapitävyyttä.</p></div>
-              <div><h4>04 / Laadunvarmistus ja analytiikka</h4><p>Rakensin Pythonilla ja Node.js:llä paikallisia SEO-tarkistuksia ja dataexportteja. Kokosin analyysin Power BI -raportiksi. GA4-seurannalle valmisteltiin suostumukseen perustuva toteutus.</p></div>
+              <div><h4>Kilpailija- ja avainsana-analyysi</h4><p>Kilpailijoiden HTML-sivujen ja kuva-URL-osoitteiden analysointi sekä avainsanojen ja kysymysaiheiden kartoitus sivuston sisältörakenteen tueksi.</p><p><strong>Työkalut:</strong> Screaming Frog, Ahrefs, Python, pandas.</p></div>
+              <div><h4>Web-kehitys ja tekninen SEO</h4><p>Astro-pohjaisen verkkosivuston kehitys, palvelukohtaiset sivut, yksilölliset metatiedot, JSON-LD-rakenteinen data sekä robots.txt- ja sitemap.xml-toteutukset. Julkaisutilaan perustuva indeksoinnin ja analytiikan hallinta.</p><p><strong>Työkalut:</strong> Astro, TypeScript, CSS, GitHub, Cloudflare Pages.</p></div>
+              <div><h4>GEO &amp; AEO</h4><p>Tekoälyhakujen lähtötilanteen testaus ja dokumentointi. Brändimainintojen, suositusten, lähdeviittausten ja vastausten paikkansapitävyyden analysointi.</p><p><strong>Työkalut:</strong> ChatGPT Search, Google AI Mode.</p></div>
+              <div><h4>Laadunvarmistus ja analytiikka</h4><p>SEO-tarkistusten automatisointi, CSV- ja JSON-tulosten tuottaminen sekä analyysien visualisointi Power BI -raportissa. Suostumukseen perustuvan GA4-seurannan tekninen valmistelu.</p><p><strong>Työkalut:</strong> Python, Node.js, Power BI, DAX, GA4.</p></div>
             </div>
           </div>
           <section className="case-architecture modern-seo-framework" aria-labelledby="framework-title">
