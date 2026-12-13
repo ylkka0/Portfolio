@@ -1,3 +1,5 @@
+import ValonsarallaDashboard from './ValonsarallaDashboard';
+
 const metrics = [
   ['453', 'Kilpailijoiden HTML-sivua analysoitu'],
   ['284', 'Kuva-URL-osoitetta analysoitu'],
@@ -72,6 +74,7 @@ export default function ValonsarallaPage() {
             </div>
             <p className="case-caption">Pieni, vaihteleva testiotanta. Ei yleinen näkyvyyspisteytys eikä näyttö optimoinnin vaikutuksesta.</p>
           </div>
+          <ValonsarallaDashboard />
           <div className="case-outcome">
             <h3>Lopputulos</h3>
             <p>Verkkosivuston esikatseluversio, tekninen SEO-pohja, dokumentoitu AI-hakujen lähtötilanne ja kolmisivuinen Power BI -raportti.</p>
