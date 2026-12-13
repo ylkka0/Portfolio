@@ -98,6 +98,10 @@ function SectionHeading({ eyebrow, title, text }: { eyebrow: string; title: stri
   );
 }
 
+function ProjectName({ project }: { project: Project }) {
+  return <span className="project-name" data-project={project.illustration}>{project.illustration === 'illustrator' ? <>Visual Design <span className="project-name-ui">&amp; UI</span></> : project.title}</span>;
+}
+
 function ProjectVisual({ kind }: { kind: string }) {
   const project = projects.find(p => p.illustration === kind);
   if (project?.preview) return <div className="project-visual visual-image"><img src={project.preview} alt={project.title + ' - projektikuva'}/></div>;
@@ -133,7 +137,7 @@ function MasadeskPage() {
         <section id="masadesk" className="section case-section">
           <div className="container case-layout masadesk-case">
             <div className="case-intro">
-              <h1><span className="case-title-name masadesk-title-name">Masadesk</span> - <span className="case-title-subtitle masadesk-title-subtitle">AI-avusteinen IT-tukipalvelu</span></h1>
+              <h1><span className="case-title-name masadesk-title-name project-name" data-project="masadesk">Masadesk</span> - <span className="case-title-subtitle masadesk-title-subtitle">AI-avusteinen IT-tukipalvelu</span></h1>
               <p>Paikalliseen tekoälyyn perustuva tukipyyntöjen luokitteludemo.</p>
               <p className="case-technologies">n8n · Ollama · Qwen · Freshdesk API · Docker · JavaScript</p>
               <h3>Projektin tavoite</h3>
@@ -218,7 +222,7 @@ function App() {
         <nav className="nav" aria-label="Päänavigaatio">
           <div className="project-nav" onMouseEnter={() => { if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) setProjectsOpen(true); }} onMouseLeave={() => { if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) setProjectsOpen(false); }} onBlur={e => { if (!e.currentTarget.contains(e.relatedTarget)) setProjectsOpen(false); }} onKeyDown={e => { if (e.key === 'Escape') { setProjectsOpen(false); e.currentTarget.querySelector('button')?.focus(); } }}>
             <button className="project-trigger" aria-expanded={projectsOpen} aria-controls="project-dropdown" onClick={() => setProjectsOpen(!projectsOpen)}>Projektit <ChevronDown size={13}/></button>
-            {projectsOpen && <div className="dropdown-wrap" id="project-dropdown"><div className="project-dropdown"><div className="dropdown-list">{projects.map((project,i) => <a key={project.number} className={activeProject===i?'selected':''} href={project.link.startsWith('./') ? project.link : homeAnchor('project-'+project.number)} onMouseEnter={() => setActiveProject(i)} onFocus={() => setActiveProject(i)} onClick={closeMenu}><strong>{project.title}</strong><small>{project.short ?? ['AI ja automaatio','Web ja palvelumuotoilu','UX ja digitaaliset palvelut','Pelikehitys'][Number(project.number)-1]}</small></a>)}</div><div className="dropdown-preview" key={activeProject}><ProjectVisual kind={projects[activeProject].illustration}/><p>{projects[activeProject].description}</p></div></div></div>}
+            {projectsOpen && <div className="dropdown-wrap" id="project-dropdown"><div className="project-dropdown"><div className="dropdown-list">{projects.map((project,i) => <a key={project.number} className={activeProject===i?'selected':''} href={project.link.startsWith('./') ? project.link : homeAnchor('project-'+project.number)} onMouseEnter={() => setActiveProject(i)} onFocus={() => setActiveProject(i)} onClick={closeMenu}><strong><ProjectName project={project}/></strong><small>{project.short ?? ['AI ja automaatio','Web ja palvelumuotoilu','UX ja digitaaliset palvelut','Pelikehitys'][Number(project.number)-1]}</small></a>)}</div><div className="dropdown-preview" key={activeProject}><ProjectVisual kind={projects[activeProject].illustration}/><p>{projects[activeProject].description}</p></div></div></div>}
           </div>
           <a className="info-nav-link" href={homeAnchor("osaaminen")} onClick={closeMenu}>Skills</a>
           <a className="info-nav-link" href={homeAnchor("minusta")} onClick={closeMenu}>Info</a>
@@ -244,7 +248,7 @@ function App() {
                   <ProjectVisual kind={project.illustration} />
                   <div className="project-info">
                     <div className="project-meta"><span>{project.number} / {project.category}</span>{project.featured && <span className="featured-label">FEATURED</span>}</div>
-                    <h3>{project.link.startsWith('./') ? <a href={project.link}>{project.title}</a> : project.title}</h3>
+                    <h3>{project.link.startsWith('./') ? <a href={project.link}><ProjectName project={project}/></a> : <ProjectName project={project}/>}</h3>
                     <p>{project.description}</p>
                     <div className="tech-tags">{project.technologies.map(tech => <span key={tech}>{tech}</span>)}</div>
                     <a className="project-link" href={project.link} {...(project.link.startsWith('http') ? {target:'_blank', rel:'noopener noreferrer'} : {})}>{project.action} <ArrowUpRight size={17}/></a>

@@ -130,9 +130,7 @@
 .projects-grid>.project-card .project-info h3{margin:0 0 10px}
 .projects-grid>.project-card .project-info p{margin:0 0 10px}
 .projects-grid>.project-card .project-link{margin-top:5px}
-.case-title-name.valonsaralla-title-name{color:#e9b79a}
 .case-title-subtitle.valonsaralla-title-subtitle{color:#e6d2a2}
-.case-title-name.masadesk-title-name{color:#e7ad87}
 .case-title-subtitle.masadesk-title-subtitle{color:#efd9b7}
 @media(max-width:600px){.projects-section>.container,.skills-section>.container{width:calc(100% - 36px)}.projects-grid>.project-card{grid-template-columns:minmax(0,1fr) minmax(0,105px);gap:14px;padding:20px 0}.projects-grid>.project-card>.project-visual{height:92px}.projects-grid>.project-card>.visual-simple{font-size:12px;padding:5px}.projects-grid>.project-card .project-info h3{font-size:20px}.projects-grid>.project-card .project-info p{font-size:13px}.projects-grid>.project-card .project-link{font-size:12px}}
 
@@ -194,3 +192,14 @@
 .bi-bars{scrollbar-gutter:stable;padding-right:12px;scrollbar-width:thin;scrollbar-color:#58676f transparent}
 .bi-dashboard .bi-bar{grid-template-columns:minmax(0,1.3fr) minmax(28px,1fr) minmax(38px,auto);gap:10px}
 .bi-bar-value{text-align:right;color:#e4e9ec;padding-right:3px}
+
+/* Project name palette sampled from the supplied reference swatches */
+.project-name[data-project="masadesk"]{color:#4eb76d}
+.project-name[data-project="valonsaralla"]{color:#e9dfd7}
+.project-name[data-project="taide"]{color:#e999d6}
+.project-name[data-project="soite"]{color:#f6701b}
+.project-name[data-project="pilkki"]{color:#e1541b}
+.project-name[data-project="illustrator"]{color:#92c761}
+.project-name[data-project="mpappa"]{color:#5d82d1}
+.project-name[data-project="fishing"]{color:#adadad}
+.project-name[data-project="illustrator"] .project-name-ui{color:#be6141}

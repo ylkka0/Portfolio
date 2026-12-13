@@ -24,7 +24,7 @@ export default function ValonsarallaPage() {
       <section id="valonsaralla" className="section case-section">
         <div className="container case-layout masadesk-case valonsaralla-case">
           <div className="case-intro">
-            <h1><span className="case-title-name valonsaralla-title-name">Valonsaralla</span> - <span className="case-title-subtitle valonsaralla-title-subtitle">Modern AI SEO &amp; Intelligence</span></h1>
+            <h1><span className="case-title-name valonsaralla-title-name project-name" data-project="valonsaralla">Valonsaralla</span> - <span className="case-title-subtitle valonsaralla-title-subtitle">Modern AI SEO &amp; Intelligence</span></h1>
             <p>Asiakasprojekti, jossa yhdistyvät verkkosivuston kehitys, hakukoneoptimointi, tekoälyhaut ja data-analytiikka.</p>
             <p className="case-technologies">Astro · TypeScript · Python · SEO · GEO · AEO · Power BI · Cloudflare Pages</p>
             <h3>Projektin tavoite</h3>
