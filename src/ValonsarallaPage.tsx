@@ -7,6 +7,14 @@ const metrics = [
   ['3', 'Power BI -raporttisivua'],
 ];
 
+const framework = [
+  { code: 'SEO', title: 'Search Engine Optimization', subtitle: 'Hakukonenäkyvyys', done: 'Kolmen kilpailijan tekninen analyysi, avainsanatutkimus, yksilölliset metatiedot, H1-otsikot, sisäinen linkitys sekä sitemap- ja robots-toteutukset.', next: 'Tuotantosivuston indeksoinnin, hakusijoitusten ja orgaanisen liikenteen seuranta Search Consolessa.' },
+  { code: 'AEO', title: 'Answer Engine Optimization', subtitle: 'Vastauksiin optimoitu sisältö', done: 'Avainsanojen ja asiakkaiden kysymysaiheiden kartoitus sekä palvelukohtaisten sisältöjen suunnittelu vastaamaan tiedontarpeisiin.', next: 'Kysymys-vastaussisältöjen täydentäminen ja vastausten löydettävyyden testaaminen julkaisun jälkeen.' },
+  { code: 'GEO', title: 'Generative Engine Optimization', subtitle: 'Tekoälyn maininnat ja suositukset', done: 'Kahdeksan AI-hakutestiä ChatGPT Searchissa ja Google AI Modessa. Brändimainintojen, suositusten, lähdeviittausten ja vastausten tarkkuuden dokumentointi.', next: 'Samojen hakutestien toistaminen julkaisun jälkeen sekä näkyvyyden muutosten analysointi.' },
+  { code: 'AIO', title: 'AI Optimization', subtitle: 'Tekoälylle ymmärrettävä sisältö', done: 'Selkeä palvelusivurakenne, yhdenmukaiset yritys- ja palvelutiedot sekä jäsennettävä JSON-LD kaikilla kymmenellä HTML-sivulla.', next: 'Yritystietojen oikeellisuuden ja yhdenmukaisuuden varmistaminen sekä AI-vastausten lähteiden seuranta. Rakenteinen data ei takaa AI-näkyvyyttä.' },
+  { code: 'SXO', title: 'Search Experience Optimization', subtitle: 'Käyttäjäkokemus ja konversiot', done: 'Palvelukohtaiset sivut, hinnasto ja yhteydenottopolku sekä suostumukseen perustuvan GA4-analytiikan tekninen valmius.', next: 'Kuvien, suorituskyvyn ja yhteydenottolomakkeen lopullinen testaus sekä yhteydenottojen ja konversioiden mittaaminen.' },
+];
+
 export default function ValonsarallaPage() {
   return (
     <>
@@ -37,6 +45,24 @@ export default function ValonsarallaPage() {
               <div><h4>04 / Laadunvarmistus ja analytiikka</h4><p>Rakensin Pythonilla ja Node.js:llä paikallisia SEO-tarkistuksia ja dataexportteja. Kokosin analyysin Power BI -raportiksi. GA4-seurannalle valmisteltiin suostumukseen perustuva toteutus.</p></div>
             </div>
           </div>
+          <section className="case-architecture modern-seo-framework" aria-labelledby="framework-title">
+            <h3 id="framework-title">Modern SEO Framework</h3>
+            <p>Valonsarallan toteutus viiden toisiaan tukevan osa-alueen kautta.</p>
+            <div className="framework-list">
+              {framework.map(area => (
+                <article key={area.code} className={'framework-item framework-' + area.code.toLowerCase()}>
+                  <div className="framework-header">
+                    <strong className="framework-code">{area.code}</strong>
+                    <div><h4>{area.title}</h4><p>{area.subtitle}</p></div>
+                  </div>
+                  <div className="framework-details">
+                    <div><h5>Toteutettu</h5><p>{area.done}</p></div>
+                    <div><h5>Jatkokehitys</h5><p>{area.next}</p></div>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
           <div className="case-architecture">
             <h3>Konkreettinen esimerkki - AI-hakujen lähtötilanne</h3>
             <p>Testasin 11.12.2026 neljä kysymystä kahdella alustalla ennen varsinaista julkaisua. Kuudessa brändittömässä hakutestissä Valonsaralla mainittiin kerran. Kahdessa brändikohtaisessa haussa yritys mainittiin molemmissa, mutta täsmällisiä yrityskohtaisia hintoja ei saatu.</p>

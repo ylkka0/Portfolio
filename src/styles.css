@@ -135,3 +135,19 @@
 .case-title-name.masadesk-title-name{color:#e7ad87}
 .case-title-subtitle.masadesk-title-subtitle{color:#efd9b7}
 @media(max-width:600px){.projects-section>.container,.skills-section>.container{width:calc(100% - 36px)}.projects-grid>.project-card{grid-template-columns:minmax(0,1fr) minmax(0,105px);gap:14px;padding:20px 0}.projects-grid>.project-card>.project-visual{height:92px}.projects-grid>.project-card>.visual-simple{font-size:12px;padding:5px}.projects-grid>.project-card .project-info h3{font-size:20px}.projects-grid>.project-card .project-info p{font-size:13px}.projects-grid>.project-card .project-link{font-size:12px}}
+
+/* Modern SEO Framework */
+.framework-list{display:grid;gap:12px;margin-top:24px}
+.framework-item{--framework-accent:#83a8d7;--framework-tint:#83a8d708;border:1px solid color-mix(in srgb,var(--framework-accent) 28%,transparent);border-left:5px solid var(--framework-accent);background:var(--framework-tint);border-radius:7px;min-width:0;padding:19px 24px}
+.framework-aeo{--framework-accent:#66bdb4;--framework-tint:#66bdb408}
+.framework-geo{--framework-accent:#b19adf;--framework-tint:#b19adf08}
+.framework-aio{--framework-accent:#e5ad68;--framework-tint:#e5ad6808}
+.framework-sxo{--framework-accent:#83c69a;--framework-tint:#83c69a08}
+.framework-header{display:grid;grid-template-columns:92px minmax(0,1fr);align-items:center;gap:16px}
+.framework-code{font-size:29px;font-weight:600;letter-spacing:-.7px;color:var(--framework-accent)}
+.framework-header h4{font-size:19px;line-height:1.35;font-weight:500;margin:0;color:#f3f4f5}
+.masadesk-case .framework-header p{margin:2px 0 0;color:#b9c3cb;font-size:15px}
+.framework-details{margin:15px 0 0 108px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.framework-details h5{font-size:12px;line-height:1.4;margin:0 0 6px;font-weight:600;color:var(--framework-accent)}
+.masadesk-case .framework-details p{font-size:14px;line-height:1.65;margin:0}
+@media(max-width:680px){.framework-item{padding:16px}.framework-header{grid-template-columns:58px minmax(0,1fr);gap:10px}.framework-code{font-size:24px}.framework-header h4{font-size:17px}.framework-details{margin-left:0;grid-template-columns:1fr;gap:14px}}
