@@ -207,3 +207,6 @@
 .project-name[data-project="djatlov"]{color:#ed1d26}
 
 .project-name[data-project="illustrator"] .project-name-amp{color:#be6141}
+
+/* Breathing room before each technical method's tools */
+.valonsaralla-methods .method-tools{margin-top:12px}
