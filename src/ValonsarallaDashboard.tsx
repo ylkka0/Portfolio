@@ -43,7 +43,7 @@ function GeoReport() {
     </div>
     <div className="bi-stats"><Stat label="AI-hakutestit" value={filtered.length}/><Stat label="Bränditön näkyvyys" value={percent(nonbranded.reduce((n,row)=>n+row.mentioned,0),nonbranded.length)}/><Stat label="Brändimaininnat" value={percent(filtered.reduce((n,row)=>n+row.mentioned,0),filtered.length)}/><Stat label="Oman sivuston viittaukset" value={filtered.reduce((n,row)=>n+row.websiteCited,0)}/></div>
     <div className="bi-chart-grid"><Bars title="Bränditön näkyvyys alustoittain" rows={bars} max={100} onSelect={label=>setPlatform(platform===label?'':label)} selected={platform}/><Bars title="Ehdokasmaininnat AI-vastauksissa" rows={candidates}/></div>
-    <p className="case-caption">Lähtötilanne 11.12.2026. Maininnat kuvaavat tämän testikierroksen vastauksia, eivät yleistä näkyvyyttä. Brändihakuja ei lasketa brändittömään näkyvyyteen. Ehdokaslista perustuu kirjattuihin brändittömiin hakuihin.</p>
+    <p className="case-caption">Lähtötilanne 11.12.2026. Maininnat kuvaavat tämän testikierroksen vastauksia, eivät yleistä näkyvyyttä.</p>
   </>;
 }
 function TechnicalReport() {

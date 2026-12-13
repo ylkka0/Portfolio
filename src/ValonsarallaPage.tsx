@@ -49,7 +49,7 @@ export default function ValonsarallaPage() {
           </div>
           <section className="case-architecture modern-seo-framework" aria-labelledby="framework-title">
             <h3 id="framework-title">SEO Framework</h3>
-            <p>Viisi toisiaan tukevaa osa-aluetta</p>
+            <p>Viisi toisiaan tukevaa osa-aluetta.</p>
             <div className="framework-list">
               {framework.map(area => (
                 <article key={area.code} className={'framework-item framework-' + area.code.toLowerCase()}>
