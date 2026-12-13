@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import ValonsarallaPage from './ValonsarallaPage';
 import { ArrowDown, ArrowUpRight, Braces, Check, ChevronDown, Code2, Github, Layers3, Mail, Workflow } from 'lucide-react';
 
 type Project = {
@@ -27,6 +28,17 @@ const projects: Project[] = [
     illustration: 'masadesk',
     preview: new URL('./images/masadesk-workflow.png', import.meta.url).href,
     featured: true,
+  },
+  {
+    number: '10',
+    title: 'Valonsaralla',
+    category: 'WEB / SEO / GEO / AEO / DATA',
+    description: 'Valokuvaajalle toteutettu verkkosivusto sekä dataan ja tekoälyyn perustuva SEO-, GEO- ja AEO-projekti. Kilpailija-analyysi, tekninen SEO, AI-hakutestit ja Power BI -raportointi.',
+    technologies: ['Astro', 'TypeScript', 'Python', 'SEO', 'GEO', 'AEO', 'Power BI', 'Cloudflare Pages'],
+    link: './valonsaralla.html',
+    action: 'Tutustu toteutukseen',
+    illustration: 'valonsaralla',
+    short: 'Modern AI SEO & Intelligence',
   },
   {
     number: '02',
@@ -190,13 +202,14 @@ function MasadeskPage() {
 }
 
 function App() {
-  const isMasadesk = document.getElementById('root')?.dataset.page === 'masadesk';
-  const homeAnchor = (id: string) => (isMasadesk ? './index.html' : '') + '#' + id;
+  const page = document.getElementById('root')?.dataset.page;
+  const isProjectPage = page === 'masadesk' || page === 'valonsaralla';
+  const homeAnchor = (id: string) => (isProjectPage ? './index.html' : '') + '#' + id;
   const [projectsOpen, setProjectsOpen] = useState(false);
   const [activeProject, setActiveProject] = useState(0);
   const closeMenu = () => setProjectsOpen(false);
   return (
-    <div className={isMasadesk ? "site project-page" : "site"}>
+    <div className={isProjectPage ? "site project-page" : "site"}>
       <header className="site-header">
         <a href={homeAnchor("alku")} className="brand" onClick={closeMenu} aria-label="Takaisin alkuun">
           <span className="brand-symbol">M.</span>
@@ -204,7 +217,7 @@ function App() {
         <nav className="nav" aria-label="Päänavigaatio">
           <div className="project-nav" onMouseEnter={() => { if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) setProjectsOpen(true); }} onMouseLeave={() => { if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) setProjectsOpen(false); }} onBlur={e => { if (!e.currentTarget.contains(e.relatedTarget)) setProjectsOpen(false); }} onKeyDown={e => { if (e.key === 'Escape') { setProjectsOpen(false); e.currentTarget.querySelector('button')?.focus(); } }}>
             <button className="project-trigger" aria-expanded={projectsOpen} aria-controls="project-dropdown" onClick={() => setProjectsOpen(!projectsOpen)}>Projektit <ChevronDown size={13}/></button>
-            {projectsOpen && <div className="dropdown-wrap" id="project-dropdown"><div className="project-dropdown"><div className="dropdown-list">{projects.map((project,i) => <a key={project.number} className={activeProject===i?'selected':''} href={project.illustration === 'masadesk' ? project.link : homeAnchor('project-'+project.number)} onMouseEnter={() => setActiveProject(i)} onFocus={() => setActiveProject(i)} onClick={closeMenu}><strong>{project.title}</strong><small>{project.short ?? ['AI ja automaatio','Web ja palvelumuotoilu','UX ja digitaaliset palvelut','Pelikehitys'][i]}</small></a>)}</div><div className="dropdown-preview" key={activeProject}><ProjectVisual kind={projects[activeProject].illustration}/><p>{projects[activeProject].description}</p></div></div></div>}
+            {projectsOpen && <div className="dropdown-wrap" id="project-dropdown"><div className="project-dropdown"><div className="dropdown-list">{projects.map((project,i) => <a key={project.number} className={activeProject===i?'selected':''} href={project.link.startsWith('./') ? project.link : homeAnchor('project-'+project.number)} onMouseEnter={() => setActiveProject(i)} onFocus={() => setActiveProject(i)} onClick={closeMenu}><strong>{project.title}</strong><small>{project.short ?? ['AI ja automaatio','Web ja palvelumuotoilu','UX ja digitaaliset palvelut','Pelikehitys'][Number(project.number)-1]}</small></a>)}</div><div className="dropdown-preview" key={activeProject}><ProjectVisual kind={projects[activeProject].illustration}/><p>{projects[activeProject].description}</p></div></div></div>}
           </div>
           <a className="info-nav-link" href={homeAnchor("osaaminen")} onClick={closeMenu}>Skills</a>
           <a className="info-nav-link" href={homeAnchor("minusta")} onClick={closeMenu}>Info</a>
@@ -216,7 +229,7 @@ function App() {
       </header>
 
       <main>
-        {isMasadesk ? <MasadeskPage /> : <>
+        {page === "masadesk" ? <MasadeskPage /> : page === "valonsaralla" ? <ValonsarallaPage /> : <>
         <section id="alku" className="hero container">
           <div className="hero-copy"><p style={{ fontSize: 13, color: "#FFFFFF", letterSpacing: "0.16em", marginBottom: 20 }}>AI FIRST</p><h1>Web Development.<br/>Digital Design.<br/>SEO &amp; Marketing.</h1></div><a className="hero-scroll" href="#minusta">( &nbsp; scrollaa alas &nbsp; ) <ArrowDown size={12}/></a>
         </section>
@@ -230,7 +243,7 @@ function App() {
                   <ProjectVisual kind={project.illustration} />
                   <div className="project-info">
                     <div className="project-meta"><span>{project.number} / {project.category}</span>{project.featured && <span className="featured-label">FEATURED</span>}</div>
-                    <h3>{project.illustration === 'masadesk' ? <a href={project.link}>{project.title}</a> : project.title}</h3>
+                    <h3>{project.link.startsWith('./') ? <a href={project.link}>{project.title}</a> : project.title}</h3>
                     <p>{project.description}</p>
                     <div className="tech-tags">{project.technologies.map(tech => <span key={tech}>{tech}</span>)}</div>
                     <a className="project-link" href={project.link} {...(project.link.startsWith('http') ? {target:'_blank', rel:'noopener noreferrer'} : {})}>{project.action} <ArrowUpRight size={17}/></a>
@@ -267,7 +280,7 @@ function App() {
         <section id="yhteys" className="contact-section"><div className="container contact-content"><span className="eyebrow"><span className="eyebrow-line" /> 04 / YHTEYS</span><h2>Rakennetaanko jotain<br /><em>kiinnostavaa yhdessä?</em></h2><p>Paa viestiä.</p></div></section>
         </>}
       </main>
-      <footer className="site-footer container"><span>© {new Date().getFullYear()} · PORTFOLIO</span><a href={isMasadesk ? "#masadesk" : "#alku"}>TAKAISIN ALKUUN ↑</a></footer>
+      <footer className="site-footer container"><span>© {new Date().getFullYear()} · PORTFOLIO</span><a href={isProjectPage ? "#" + page : "#alku"}>TAKAISIN ALKUUN ↑</a></footer>
     </div>
   );
 }

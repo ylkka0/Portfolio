@@ -1,0 +1,64 @@
+const metrics = [
+  ['453', 'Kilpailijoiden HTML-sivua analysoitu'],
+  ['284', 'Kuva-URL-osoitetta analysoitu'],
+  ['10/10', 'Sivua läpäisi paikallisen SEO-tarkistuksen'],
+  ['8', 'Dokumentoitua AI-hakutestiä'],
+  ['37', 'Avainsanaa ja kysymysaihetta'],
+  ['3', 'Power BI -raporttisivua'],
+];
+
+export default function ValonsarallaPage() {
+  return (
+    <>
+      <div className="container case-back"><a href="./index.html#projektit">← Takaisin projekteihin</a></div>
+      <section id="valonsaralla" className="section case-section">
+        <div className="container case-layout masadesk-case valonsaralla-case">
+          <div className="case-intro">
+            <h1>Valonsaralla — Modern AI SEO &amp; Intelligence</h1>
+            <p>Asiakasprojekti, jossa yhdistyvät verkkosivuston kehitys, hakukoneoptimointi, tekoälyhaut ja data-analytiikka.</p>
+            <p className="case-technologies">Astro · TypeScript · Python · SEO · GEO · AEO · Power BI · Cloudflare Pages</p>
+            <h3>Projektin tavoite</h3>
+            <p>Rakensin Huittisissa ja Satakunnassa toimivalle valokuvaajalle verkkosivuston, jonka löydettävyyttä voidaan kehittää sekä perinteisissä hakukoneissa että tekoälypohjaisissa hakupalveluissa.</p>
+            <p>Tavoitteena oli tehdä ratkaisuja kilpailija- ja hakudatan perusteella, valmistella tekninen SEO sekä dokumentoida lähtötilanne ennen varsinaista julkaisua.</p>
+          </div>
+          <div className="case-example">
+            <h3>Projekti numeroina</h3>
+            <div className="valonsaralla-metrics">
+              {metrics.map(([value,label]) => <div key={label}><strong>{value}</strong><span>{label}</span></div>)}
+            </div>
+            <p className="case-caption">Projektin analyysikoosteen ja paikallisten testien tuloksia. Luvut kuvaavat työn laajuutta, eivät liikenteen tai myynnin kasvua.</p>
+          </div>
+          <div className="case-architecture">
+            <h3>Tekninen toteutus</h3>
+            <div className="valonsaralla-methods">
+              <div><h4>01 / Kilpailija- ja avainsana-analyysi</h4><p>Analysoin kilpailijoiden HTML-sivuja ja kuva-URL-osoitteita sekä kartoitin avainsanoja ja kysymysaiheita sivuston sisältörakenteen tueksi.</p></div>
+              <div><h4>02 / Web-kehitys ja tekninen SEO</h4><p>Toteutin Astro-pohjaisen sivuston, palvelukohtaiset sivut, metatiedot, JSON-LD-rakenteisen datan sekä robots.txt- ja sitemap.xml-toteutukset. Julkaisutila ohjaa indeksointia ja analytiikan käyttöönottoa.</p></div>
+              <div><h4>03 / GEO &amp; AEO</h4><p>Dokumentoin tekoälyhakujen lähtötilanteen ChatGPT Searchissa ja Google AI Modessa. Tarkastelin brändin mainintoja, suosituksia, lähdeviittauksia ja vastausten paikkansapitävyyttä.</p></div>
+              <div><h4>04 / Laadunvarmistus ja analytiikka</h4><p>Rakensin Pythonilla ja Node.js:llä paikallisia SEO-tarkistuksia ja dataexportteja. Kokosin analyysin Power BI -raportiksi. GA4-seurannalle valmisteltiin suostumukseen perustuva toteutus.</p></div>
+            </div>
+          </div>
+          <div className="case-architecture">
+            <h3>Konkreettinen esimerkki — AI-hakujen lähtötilanne</h3>
+            <p>Testasin 11.12.2026 neljä kysymystä kahdella alustalla ennen varsinaista julkaisua. Kuudessa brändittömässä hakutestissä Valonsaralla mainittiin kerran. Kahdessa brändikohtaisessa haussa yritys mainittiin molemmissa, mutta täsmällisiä yrityskohtaisia hintoja ei saatu.</p>
+            <div className="valonsaralla-baseline">
+              <div><span>Brändittömät haut</span><strong>1 / 6</strong><small>Brändimaininnat</small></div>
+              <div><span>Brändikohtaiset haut</span><strong>2 / 2</strong><small>Brändimaininnat</small></div>
+            </div>
+            <p className="case-caption">Pieni, vaihteleva testiotanta. Ei yleinen näkyvyyspisteytys eikä näyttö optimoinnin vaikutuksesta.</p>
+          </div>
+          <div className="case-outcome">
+            <h3>Lopputulos</h3>
+            <p>Verkkosivuston esikatseluversio, tekninen SEO-pohja, dokumentoitu AI-hakujen lähtötilanne ja kolmisivuinen Power BI -raportti.</p>
+            <p>Paikallisessa tarkistuksessa 11.12.2026 kaikki kymmenen HTML-sivua sisälsivät otsikon, metakuvauksen ja yhden H1-otsikon. JSON-LD oli jäsennettävissä kaikilla kymmenellä sivulla. Testissä ei löytynyt sen määrittelemiä virheitä.</p>
+          </div>
+          <div className="case-learning">
+            <h3>Mitä opin?</h3>
+            <p>Projektissa yhdistin verkkokehityksen, teknisen SEO:n, kilpailijadatan analysoinnin ja AI-hakujen arvioinnin samaan kokonaisuuteen.</p>
+            <p>Keskeinen oppi oli erottaa tekninen julkaisukunto, tekoälyhakujen lähtötilanne ja myöhemmin mitattavat liiketoimintatulokset toisistaan.</p>
+          </div>
+          <p className="case-disclaimer">Projektin rajaus: Julkaisua edeltävä analyysi ja toteutus. Hakusijoitusten, orgaanisen liikenteen tai myynnin kasvua ei ole osoitettu. Paikallinen tarkistus ei ole kattava SEO-, saavutettavuus- tai suorituskykyauditointi.</p>
+        </div>
+      </section>
+    </>
+  );
+}
