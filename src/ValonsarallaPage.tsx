@@ -14,7 +14,7 @@ export default function ValonsarallaPage() {
       <section id="valonsaralla" className="section case-section">
         <div className="container case-layout masadesk-case valonsaralla-case">
           <div className="case-intro">
-            <h1>Valonsaralla — Modern AI SEO &amp; Intelligence</h1>
+            <h1><span className="case-title-name valonsaralla-title-name">Valonsaralla</span> - <span className="case-title-subtitle valonsaralla-title-subtitle">Modern AI SEO &amp; Intelligence</span></h1>
             <p>Asiakasprojekti, jossa yhdistyvät verkkosivuston kehitys, hakukoneoptimointi, tekoälyhaut ja data-analytiikka.</p>
             <p className="case-technologies">Astro · TypeScript · Python · SEO · GEO · AEO · Power BI · Cloudflare Pages</p>
             <h3>Projektin tavoite</h3>
@@ -38,7 +38,7 @@ export default function ValonsarallaPage() {
             </div>
           </div>
           <div className="case-architecture">
-            <h3>Konkreettinen esimerkki — AI-hakujen lähtötilanne</h3>
+            <h3>Konkreettinen esimerkki - AI-hakujen lähtötilanne</h3>
             <p>Testasin 11.12.2026 neljä kysymystä kahdella alustalla ennen varsinaista julkaisua. Kuudessa brändittömässä hakutestissä Valonsaralla mainittiin kerran. Kahdessa brändikohtaisessa haussa yritys mainittiin molemmissa, mutta täsmällisiä yrityskohtaisia hintoja ei saatu.</p>
             <div className="valonsaralla-baseline">
               <div><span>Brändittömät haut</span><strong>1 / 6</strong><small>Brändimaininnat</small></div>

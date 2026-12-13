@@ -21,7 +21,7 @@ const projects: Project[] = [
     number: '01',
     title: 'Masadesk',
     category: 'AI / AUTOMAATIO / API',
-    description: 'Proof of concept IT-tukipyyntöjen luokitteluun. Freshdesk, n8n ja paikallinen Ollama-kielimalli muodostavat perustellun AI-ehdotuksen tukihenkilön tarkistettavaksi.',
+    description: 'AI-avusteinen IT-tukipyyntöjen luokitteludemo. Freshdesk, n8n ja paikallinen Ollama-malli tuottavat luokitteluehdotuksen tukihenkilölle.',
     technologies: ['n8n', 'Ollama', 'Qwen', 'Freshdesk API', 'Docker', 'JavaScript'],
     link: './masadesk.html',
     action: 'Tutustu toteutukseen',
@@ -33,7 +33,7 @@ const projects: Project[] = [
     number: '10',
     title: 'Valonsaralla',
     category: 'WEB / SEO / GEO / AEO / DATA',
-    description: 'Valokuvaajalle toteutettu verkkosivusto sekä dataan ja tekoälyyn perustuva SEO-, GEO- ja AEO-projekti. Kilpailija-analyysi, tekninen SEO, AI-hakutestit ja Power BI -raportointi.',
+    description: 'Valokuvaajan verkkosivusto ja dataohjattu SEO-, GEO- ja AEO-projekti. Kilpailija-analyysi, AI-hakutestit ja Power BI.',
     technologies: ['Astro', 'TypeScript', 'Python', 'SEO', 'GEO', 'AEO', 'Power BI', 'Cloudflare Pages'],
     link: './valonsaralla.html',
     action: 'Tutustu toteutukseen',
@@ -44,7 +44,7 @@ const projects: Project[] = [
     number: '02',
     title: 'Taidekupla',
     category: 'WEB / PALVELUMUOTOILU',
-    description: 'Kolmen hengen tiimissä kehitetty WordPress-pohjainen taideyhteisö. Työssä korostuivat käyttäjäymmärrys, SEO, analytiikka ja palvelun iterointi.',
+    description: 'Kolmen hengen tiimissä kehitetty WordPress-taideyhteisö. Käyttäjäymmärrys, SEO, analytiikka ja palvelun iterointi.',
     technologies: ['WordPress', 'SEO', 'Analytiikka', 'Palvelumuotoilu'],
     link: 'https://github.com/ylkka0/Portfolio/blob/main/taidekupla.fi.md',
     action: 'Projektin tiedot',
@@ -53,9 +53,9 @@ const projects: Project[] = [
   },
   {
     number: '03',
-    title: 'Soite — Tukea digiasiointiin',
+    title: 'Soite - Tukea digiasiointiin',
     category: 'UX / DIGITAALISET PALVELUT',
-    description: 'Ikääntyneille suunnatun digiasioinnin tukipalvelun prototyyppi sekä verkkosivutoteutus. Painopisteenä saavutettavuus ja asiakaslähtöinen suunnittelu.',
+    description: 'Ikääntyneiden digiasioinnin tukipalvelun prototyyppi ja verkkosivusto. Saavutettavuus ja asiakaslähtöinen suunnittelu.',
     technologies: ['Figma', 'WordPress', 'UX', 'Saavutettavuus'],
     link: 'https://github.com/ylkka0/Portfolio/blob/main/SOITE%20Digipalvelut.md',
     action: 'Projektin tiedot',
@@ -66,7 +66,7 @@ const projects: Project[] = [
     number: '04',
     title: 'PILKKI 1999',
     category: 'PELIKEHITYS / UNITY',
-    description: 'Unitylla itsenäisesti toteutettu, fysiikkapainotteinen 2D-kalastuspeli. Projektiin sisältyy myös moninpelituki.',
+    description: 'Itsenäisesti Unitylla toteutettu fysiikkapainotteinen 2D-kalastuspeli moninpelituella.',
     technologies: ['Unity', 'C#', 'Game Design'],
     link: 'https://ylkka0.itch.io/pilkki-1999',
     action: 'Pelaa peliä',
@@ -75,7 +75,7 @@ const projects: Project[] = [
   },
   {"number":"05","title":"Visual Design & UI","category":"GRAAFINEN SUUNNITTELU","description":"Kokoelma vektorigrafiikkaa: käyttöliittymää, typografiaa, kansisuunnittelua, mainoksia ja julisteita.","technologies":["Adobe Illustrator"],"link":"https://github.com/ylkka0/Portfolio/tree/main/Adobe%20Illustrator.imgs","action":"Katso kaikki työt","illustration":"illustrator","preview":"https://raw.githubusercontent.com/ylkka0/Portfolio/main/Adobe%20Illustrator.imgs/1_Lehtipainatus.png","short":"Graafinen suunnittelu"},
   {"number":"06","title":"Mpappa UI","category":"UI / PROTOTYYPPI","description":"Kuvitteellisen pelin käyttöliittymägrafiikkaa ja interaktiivinen Figma-prototyyppi.","technologies":["Figma","UI Design"],"link":"https://www.figma.com/proto/QtoQ1V1p8LAbF7n4c1X9dA/Mpappa?page-id=&node-id=4-6&starting-point-node-id=4%3A6&t=mQ1rwDTWHPIBbQIf-1","action":"Avaa Figma-prototyyppi","illustration":"mpappa","preview":new URL("./images/mpappa.webp", import.meta.url).href,"short":"Pelin käyttöliittymäprototyyppi"},
-  {"number":"07","title":"WoW Forever – Fishing Bot","category":"PYTHON / AUTOMAATIO","description":"Henkilökohtainen Python-ohjelma, jossa yhdistyvät työpöytäsovelluksen käyttöliittymä, äänipohjainen tapahtumantunnistus ja automaatiologiikka. Tämähän on siis Blizzardin tukema luomus.","technologies":["Python","GUI","Tapahtumapohjainen ohjelmointi"],"link":"https://github.com/ylkka0/Portfolio/blob/main/WoW-Forever-Fishing-Bot.md","action":"Projektin tiedot","illustration":"fishing","preview":"https://github.com/user-attachments/assets/fa995d8b-78b1-4c7a-bb48-ed17cbe74607","short":"Python ja työpöytäautomaatio"},
+  {"number":"07","title":"WoW Forever - Fishing Bot","category":"PYTHON / AUTOMAATIO","description":"Python-työpöytäsovellus, jossa yhdistyvät äänipohjainen tapahtumantunnistus ja automaatio. Tämähän on siis Blizzardin tukema luomus.","technologies":["Python","GUI","Tapahtumapohjainen ohjelmointi"],"link":"https://github.com/ylkka0/Portfolio/blob/main/WoW-Forever-Fishing-Bot.md","action":"Projektin tiedot","illustration":"fishing","preview":"https://github.com/user-attachments/assets/fa995d8b-78b1-4c7a-bb48-ed17cbe74607","short":"Python ja työpöytäautomaatio"},
   {"number":"08","title":"Djatlov.exe","category":"PELIKEHITYS / UNITY","description":"Kahdeksan viikon yksilöprojektina Unitylla toteutettu 3D-kauhudemo.","technologies":["Unity"],"link":"https://ylkka0.itch.io/djatlovgame","action":"Tutustu demoon","illustration":"djatlov","preview":new URL("./images/djatlov-rajattu.png", import.meta.url).href,"short":"Unity-kauhudemo"},
   {"number":"09","title":"kasinonaata.com","category":"WEB-KEHITYS / KESKENERÄINEN","description":"Keskeneräinen verkkosivuston kehitysprojekti.","technologies":["Web-kehitys"],"link":"https://www.kasinonaata.com/","action":"Avaa sivusto","illustration":"kasinonaata","preview":new URL("./images/kasinonaata.webp", import.meta.url).href,"short":"Keskeneräinen verkkosivusto"},
 ];
@@ -99,7 +99,7 @@ function SectionHeading({ eyebrow, title, text }: { eyebrow: string; title: stri
 
 function ProjectVisual({ kind }: { kind: string }) {
   const project = projects.find(p => p.illustration === kind);
-  if (project?.preview) return <div className="project-visual visual-image"><img src={project.preview} alt={project.title + ' – projektikuva'}/></div>;
+  if (project?.preview) return <div className="project-visual visual-image"><img src={project.preview} alt={project.title + ' - projektikuva'}/></div>;
   if (project && !['masadesk','taide','soite','pilkki'].includes(kind)) return <div className="project-visual visual-simple"><span>{project.title}</span></div>;
   if (kind === 'masadesk') return (
     <div className="project-visual visual-masadesk" aria-label="Masadesk-automaation havainnekuva">
@@ -132,7 +132,7 @@ function MasadeskPage() {
         <section id="masadesk" className="section case-section">
           <div className="container case-layout masadesk-case">
             <div className="case-intro">
-              <h1>Masadesk — AI-avusteinen IT-tukipalvelu</h1>
+              <h1><span className="case-title-name masadesk-title-name">Masadesk</span> - <span className="case-title-subtitle masadesk-title-subtitle">AI-avusteinen IT-tukipalvelu</span></h1>
               <p>Paikalliseen tekoälyyn perustuva tukipyyntöjen luokitteludemo.</p>
               <p className="case-technologies">n8n · Ollama · Qwen · Freshdesk API · Docker · JavaScript</p>
               <h3>Projektin tavoite</h3>
@@ -231,7 +231,7 @@ function App() {
       <main>
         {page === "masadesk" ? <MasadeskPage /> : page === "valonsaralla" ? <ValonsarallaPage /> : <>
         <section id="alku" className="hero container">
-          <div className="hero-copy"><p style={{ fontSize: 13, color: "#FFFFFF", letterSpacing: "0.16em", marginBottom: 20 }}>AI FIRST</p><h1>Web Development.<br/>Digital Design.<br/>SEO &amp; Marketing.</h1></div><a className="hero-scroll" href="#minusta">( &nbsp; scrollaa alas &nbsp; ) <ArrowDown size={12}/></a>
+          <div className="hero-copy"><p style={{ fontSize: 13, color: "#FFFFFF", letterSpacing: "0.16em", marginBottom: 20 }}>AI FIRST</p><h1>Web Development.<br/>Digital Design.<br/>Modern SEO, Marketing &amp; Analysis.</h1></div><a className="hero-scroll" href="#minusta">( &nbsp; scrollaa alas &nbsp; ) <ArrowDown size={12}/></a>
         </section>
 
         <section id="projektit" className="section projects-section">

@@ -118,3 +118,20 @@
 .valonsaralla-metrics span,.valonsaralla-baseline span,.valonsaralla-baseline small{font-size:13px;line-height:1.55;color:#c5ced5}
 .valonsaralla-methods{gap:22px 40px}.valonsaralla-methods h4{font:400 17px/1.3 Arial;margin:12px 0 8px}.valonsaralla-methods p{margin:0}
 @media(max-width:680px){.valonsaralla-methods{grid-template-columns:1fr;gap:18px}}
+
+/* Compact project list with shared preview visuals */
+.projects-section>.container{width:min(1050px,calc(100% - 48px))}
+.projects-grid>.project-card{display:grid;grid-template-columns:minmax(0,1fr) clamp(180px,23vw,250px);gap:24px;align-items:center;padding:22px 0}
+.projects-grid>.project-card>.project-info{grid-column:1;grid-row:1;min-width:0;padding:0;justify-content:center}
+.projects-grid>.project-card>.project-visual{display:flex;grid-column:2;grid-row:1;min-height:0;width:100%;height:136px;overflow:hidden;border-radius:5px;background:#18232c}
+.projects-grid>.project-card>.visual-image img{display:block;width:100%;height:100%;object-fit:contain}
+.projects-grid>.project-card>.visual-simple{font-size:20px;text-align:center;padding:10px}
+.projects-grid>.project-card>.visual-image{background:#101820}
+.projects-grid>.project-card .project-info h3{margin:0 0 10px}
+.projects-grid>.project-card .project-info p{margin:0 0 10px}
+.projects-grid>.project-card .project-link{margin-top:5px}
+.case-title-name.valonsaralla-title-name{color:#e9b79a}
+.case-title-subtitle.valonsaralla-title-subtitle{color:#e6d2a2}
+.case-title-name.masadesk-title-name{color:#e7ad87}
+.case-title-subtitle.masadesk-title-subtitle{color:#efd9b7}
+@media(max-width:600px){.projects-section>.container{width:calc(100% - 36px)}.projects-grid>.project-card{grid-template-columns:minmax(0,1fr) minmax(0,105px);gap:14px;padding:20px 0}.projects-grid>.project-card>.project-visual{height:92px}.projects-grid>.project-card>.visual-simple{font-size:12px;padding:5px}.projects-grid>.project-card .project-info h3{font-size:20px}.projects-grid>.project-card .project-info p{font-size:13px}.projects-grid>.project-card .project-link{font-size:12px}}
