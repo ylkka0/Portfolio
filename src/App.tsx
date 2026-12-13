@@ -99,7 +99,7 @@ function SectionHeading({ eyebrow, title, text }: { eyebrow: string; title: stri
 }
 
 function ProjectName({ project }: { project: Project }) {
-  return <span className="project-name" data-project={project.illustration}>{project.illustration === 'illustrator' ? <>Visual Design <span className="project-name-ui">&amp; UI</span></> : project.title}</span>;
+  return <span className="project-name" data-project={project.illustration}>{project.illustration === 'illustrator' ? <>Visual Design <span className="project-name-amp">&amp;</span> <span className="project-name-ui">UI</span></> : project.title}</span>;
 }
 
 function ProjectVisual({ kind }: { kind: string }) {
