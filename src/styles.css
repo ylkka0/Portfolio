@@ -189,3 +189,8 @@
 .bi-photo-grid img{display:block;width:100%;height:180px;object-fit:contain}
 .bi-photo-grid figcaption{font-size:12px;margin-top:8px;color:#c5ced5}
 @media(max-width:680px){.bi-dashboard{padding:13px}.bi-chart-grid,.bi-photo-grid{grid-template-columns:1fr}.bi-tabs button{font-size:12px;padding:8px}.bi-filters label{flex-basis:100%}.bi-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.bi-stat{padding:10px}.bi-photo-grid img{height:auto;max-height:300px}}
+
+/* Keep dashboard values clear of the vertical scrollbar */
+.bi-bars{scrollbar-gutter:stable;padding-right:12px;scrollbar-width:thin;scrollbar-color:#58676f transparent}
+.bi-dashboard .bi-bar{grid-template-columns:minmax(0,1.3fr) minmax(28px,1fr) minmax(38px,auto);gap:10px}
+.bi-bar-value{text-align:right;color:#e4e9ec;padding-right:3px}
