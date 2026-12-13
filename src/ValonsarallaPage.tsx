@@ -48,8 +48,8 @@ export default function ValonsarallaPage() {
             </div>
           </div>
           <section className="case-architecture modern-seo-framework" aria-labelledby="framework-title">
-            <h3 id="framework-title">Modern SEO Framework</h3>
-            <p>Valonsarallan toteutus viiden toisiaan tukevan osa-alueen kautta.</p>
+            <h3 id="framework-title">SEO Framework</h3>
+            <p>Viisi toisiaan tukevaa osa-aluetta</p>
             <div className="framework-list">
               {framework.map(area => (
                 <article key={area.code} className={'framework-item framework-' + area.code.toLowerCase()}>
@@ -67,7 +67,7 @@ export default function ValonsarallaPage() {
           </section>
           <div className="case-architecture">
             <h3>Konkreettinen esimerkki - AI-hakujen lähtötilanne</h3>
-            <p>Testasin 11.12.2026 neljä kysymystä kahdella alustalla ennen varsinaista julkaisua. Kuudessa brändittömässä hakutestissä Valonsaralla mainittiin kerran. Kahdessa brändikohtaisessa haussa yritys mainittiin molemmissa, mutta täsmällisiä yrityskohtaisia hintoja ei saatu.</p>
+            <p>Testasin neljä kysymystä kahdella alustalla ennen varsinaista julkaisua. Kuudessa brändittömässä hakutestissä Valonsaralla mainittiin kerran. Kahdessa brändikohtaisessa haussa yritys mainittiin molemmissa, mutta esim. täsmällisiä yrityskohtaisia hintoja ei saatu.</p>
             <div className="valonsaralla-baseline">
               <div><span>Brändittömät haut</span><strong>1 / 6</strong><small>Brändimaininnat</small></div>
               <div><span>Brändikohtaiset haut</span><strong>2 / 2</strong><small>Brändimaininnat</small></div>

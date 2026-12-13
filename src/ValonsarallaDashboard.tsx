@@ -83,14 +83,13 @@ export default function ValonsarallaDashboard() {
   const [view,setView]=useState(0);
   const available=photos.filter(photo=>screenshots[photo.file]);
   return <section className="case-architecture bi-section" aria-labelledby="bi-heading">
-    <h3 id="bi-heading">Business Intelligence &amp; Analytics</h3>
-    <p>Interaktiivinen verkkoversio alkuperäisten Power BI -raporttien aineistosta. Valitse raportti ja kokeile suodattimia.</p>
+    <h3 id="bi-heading">BI &amp; Analytiikka</h3>
+    <p>Interaktiivinen verkkoversio alkuperäisten Power BI -raporttien aineistosta.</p>
     <div className="bi-dashboard">
       <div className="bi-tabs" role="group" aria-label="Valitse raporttinäkymä">{reportTitles.map((label,i)=><button type="button" key={label} aria-pressed={view===i} onClick={()=>setView(i)}>{label}</button>)}</div>
       <h4 className="bi-report-title">{reportTitles[view]}</h4>
       {view===0?<GeoReport/>:view===1?<TechnicalReport/>:<KeywordReport/>}
     </div>
-    <p className="case-caption">React + TypeScript. Alkuperäisten CSV-aineistojen valikoidut kentät, staattinen julkaisu. Ei yhteyttä Power BI Serviceen eikä reaaliaikaista dataa.</p>
-    {available.length>0&&<div className="bi-originals"><h3>Alkuperäiset Power BI -raportit</h3><p>Kuvakaappaukset itse rakennetuista raporteista. Avaa kuva alkuperäisessä koossa.</p><div className="bi-photo-grid">{available.map(photo=><figure key={photo.file}><a href={screenshots[photo.file]} target="_blank" rel="noopener noreferrer"><img src={screenshots[photo.file]} alt={photo.title+' - Power BI -raportti'} loading="lazy"/></a><figcaption>{photo.title} ↗</figcaption></figure>)}</div></div>}
+    {available.length>0&&<div className="bi-originals"><h3>Alkuperäiset Power BI -raportit</h3><p>Kuvakaappaukset itse rakennetuista raporteista.</p><div className="bi-photo-grid">{available.map(photo=><figure key={photo.file}><a href={screenshots[photo.file]} target="_blank" rel="noopener noreferrer"><img src={screenshots[photo.file]} alt={photo.title+' - Power BI -raportti'} loading="lazy"/></a><figcaption>{photo.title} ↗</figcaption></figure>)}</div></div>}
   </section>;
 }
