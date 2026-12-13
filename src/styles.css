@@ -131,7 +131,7 @@
 .projects-grid>.project-card .project-info p{margin:0 0 10px}
 .projects-grid>.project-card .project-link{margin-top:5px}
 .case-title-subtitle.valonsaralla-title-subtitle{color:#e6d2a2}
-.case-title-subtitle.masadesk-title-subtitle{color:#efd9b7}
+.case-title-subtitle.masadesk-title-subtitle{color:#858af6}
 @media(max-width:600px){.projects-section>.container,.skills-section>.container{width:calc(100% - 36px)}.projects-grid>.project-card{grid-template-columns:minmax(0,1fr) minmax(0,105px);gap:14px;padding:20px 0}.projects-grid>.project-card>.project-visual{height:92px}.projects-grid>.project-card>.visual-simple{font-size:12px;padding:5px}.projects-grid>.project-card .project-info h3{font-size:20px}.projects-grid>.project-card .project-info p{font-size:13px}.projects-grid>.project-card .project-link{font-size:12px}}
 
 /* Modern SEO Framework */
