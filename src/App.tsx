@@ -81,10 +81,11 @@ const projects: Project[] = [
 ];
 
 const stack = [
-  { title: 'Kehitys', items: 'TypeScript · HTML · CSS · Python · C# · SQL · Git · GitHub · REST API · Unity · Cloudflare · React · Vite' },
-  { title: 'Automaatio & AI', items: 'n8n · Power Automate · LLM · Ollama · Qwen · Docker · Freshdesk · API-integraatiot · Prompt engineering · AI-avusteinen ohjelmistokehitys · AI-agentit' },
-  { title: 'Digitaalinen liiketoiminta & Design', items: 'WordPress · Shopify · Figma · Adobe Creative Cloud · GIMP · UI/UX · Palvelumuotoilu · Saavutettavuus · Data-analytiikka · CRM' },
-  { title: 'Digitaalinen markkinointi', items: 'SEO · GEO · AEO · Google Analytics 4 · Google Search Console · Avainsanatutkimus · Sisältöstrategia · Konversio-optimointi (CRO)' },
+  { title: 'Kehitys', items: 'TypeScript · JavaScript · HTML · CSS · Python · C# · React · Git · GitHub · REST API · Cloudflare' },
+  { title: 'Automaatio & AI', items: 'n8n · Power Automate · RPA · LLM · Ollama · Docker · Freshdesk · API-integraatiot · Prompt Engineering · AI-agentit' },
+  { title: 'Data & Business Intelligence', items: 'Power BI · Excel · SQL · Pandas · Power Query · ETL · Datamallinnus · Datan visualisointi' },
+  { title: 'Digitaalinen liiketoiminta & Design', items: 'WordPress · Shopify · Figma · Adobe Creative Cloud · UI/UX · Palvelumuotoilu · Saavutettavuus · CRM' },
+  { title: 'Digitaalinen markkinointi', items: 'SEO · GEO · AEO · Technical SEO · Google Analytics 4 · Google Search Console · Avainsanatutkimus · Kilpailija-analyysi · Sisältöstrategia · CRO' },
 ];
 
 function SectionHeading({ eyebrow, title, text }: { eyebrow: string; title: string; text?: string }) {
