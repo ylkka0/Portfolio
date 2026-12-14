@@ -135,6 +135,84 @@ const cases = {
       ]
     ],
     "note": ""
+  },
+  "pilkki-1999": {
+    "title": "PILKKI 1999",
+    "color": "pilkki",
+    "intro": "Itsenäisesti Unitylla toteutettu fysiikkapainotteinen 2D-kalastuspeli moninpelituella.",
+    "tech": "Unity · C# · Game Design · 2D-fysiikka",
+    "sections": [
+      [
+        "Projektin tavoite",
+        "Suomalaisia kalastuspeliperinteitä kunnioittava 2D-peli, jossa fysiikka on keskeinen osa pelattavuutta."
+      ],
+      [
+        "01 / Pelimekaniikka",
+        "Fysiikkapainotteinen kalastus ja 2D-pelimaailma Unity-pelimoottorilla."
+      ],
+      [
+        "02 / Moninpeli ja julkaisu",
+        "Yksilöprojektina toteutettuun peliin sisältyy moninpelituki. Pelin itch.io-sivulla on ladattava demo."
+      ]
+    ],
+    "links": [
+      [
+        "Pelaa tai lataa peli itch.io:ssa",
+        "https://ylkka0.itch.io/pilkki-1999"
+      ]
+    ],
+    "images": [
+      [
+        "PILKKI 1999 - näkymä 1",
+        "https://github.com/user-attachments/assets/36b39f76-40e7-40ba-ba81-e6d428ddcc07"
+      ],
+      [
+        "Näkymä 2",
+        "https://github.com/user-attachments/assets/09765270-9b30-4947-9089-1f77d0e103c1"
+      ],
+      [
+        "Näkymä 3",
+        "https://github.com/user-attachments/assets/a4d23ae9-5319-4ec1-808f-a577e493733e"
+      ],
+      [
+        "Ahven",
+        "https://github.com/user-attachments/assets/1c6f9d1f-c0bc-4e58-a9b9-70979a10c640"
+      ]
+    ],
+    "note": ""
+  },
+  "djatlov": {
+    "title": "Djatlov.exe",
+    "color": "djatlov",
+    "intro": "Kahdeksan viikon yksilöprojektina Unitylla toteutettu 3D-kauhudemo.",
+    "tech": "Unity · 3D · Game Design",
+    "sections": [
+      [
+        "Projektin tavoite",
+        "Vuoden 1959 Djatlovin solan mysteeristä inspiraationsa saanut fiktiivinen kauhupeli."
+      ],
+      [
+        "01 / Pelikehitys",
+        "3D-kauhudemon toteutus Unity-pelimoottorilla kahdeksan viikon yksilöprojektina."
+      ],
+      [
+        "02 / Pelattava demo",
+        "Peliprojektin versio 0.9 on ladattavissa itch.io-sivulta."
+      ]
+    ],
+    "links": [
+      [
+        "Lataa Djatlov.exe itch.io:ssa",
+        "https://ylkka0.itch.io/djatlovgame"
+      ]
+    ],
+    "images": [
+      [
+        "Djatlov.exe - kansikuva",
+        new URL("./images/djatlov-rajattu.png", import.meta.url).href
+      ]
+    ],
+    "note": ""
   }
 } as const;
 
