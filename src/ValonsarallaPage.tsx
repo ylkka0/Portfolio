@@ -94,7 +94,7 @@ export default function ValonsarallaPage() {
               </p>
             </div>
           </section>
-          <p className="case-disclaimer">Projektin rajaus: Julkaisua edeltävä analyysi ja toteutus. Hakusijoitusten, orgaanisen liikenteen tai myynnin kasvua ei ole osoitettu. Paikallinen tarkistus ei ole kattava SEO-, saavutettavuus- tai suorituskykyauditointi.</p>
+          <p className="case-disclaimer">Julkaisua edeltävä analyysi ja toteutus. Hakusijoitusten, orgaanisen liikenteen tai myynnin kasvua ei ole osoitettu.</p>
         </div>
       </section>
     </>
