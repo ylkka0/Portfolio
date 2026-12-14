@@ -259,3 +259,8 @@
 /* Match Taidekupla captions and links to the Visual Design gallery */
 #taidekupla .simple-case-gallery figcaption,#taidekupla .simple-case-links .project-link{font-size:13px;color:#c5ced5;font-weight:400}
 #taidekupla .simple-case-gallery figcaption{margin-top:10px}
+
+/* Preserve widescreen gameplay screenshots in the Djatlov gallery */
+#djatlov .design-gallery-image{aspect-ratio:16/9}
+#djatlov .design-gallery-image img{object-fit:cover}
+#djatlov .simple-case-gallery figcaption{margin-top:10px}

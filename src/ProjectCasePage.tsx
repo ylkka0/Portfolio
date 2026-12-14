@@ -219,9 +219,15 @@ const cases = {
 export default function ProjectCasePage({page}: {page: keyof typeof cases}) {
   const project = cases[page];
   const developmentImage = import.meta.glob<string>('./images/juuh.png', { eager: true, query: '?url', import: 'default' })['./images/juuh.png'];
-  const galleryImages: ReadonlyArray<readonly [string, string]> = page === 'pilkki-1999' && developmentImage
-    ? [['Kehitystä', developmentImage], ...project.images.slice(1)]
-    : project.images;
+  const djatlovImages = import.meta.glob<string>('./images/dja[2345].webp', { eager: true, query: '?url', import: 'default' });
+  const djatlovGallery: ReadonlyArray<readonly [string, string]> = [3, 2, 4, 5].flatMap((number, index) => {
+    const url = djatlovImages['./images/dja' + number + '.webp'];
+    return url ? [['Näkymä ' + (index + 1), url] as const] : [];
+  });
+  const galleryImages: ReadonlyArray<readonly [string, string]> = page === 'djatlov' ? djatlovGallery
+    : page === 'pilkki-1999' && developmentImage
+      ? [['Kehitystä', developmentImage], ...project.images.slice(1)]
+      : project.images;
   return <>
     <div className="container case-back"><a href="./index.html#projektit">← Takaisin projekteihin</a></div>
     <section id={page} className="section case-section">
@@ -242,7 +248,7 @@ export default function ProjectCasePage({page}: {page: keyof typeof cases}) {
             {project.sections.slice(1).map(([title,description])=><div key={title}><h4>{title}</h4><p>{description}</p></div>)}
           </div>
         </div>}
-        {project.images.length>1&&<div className="case-architecture">
+        {galleryImages.length>1&&<div className="case-architecture">
           <h3>Kuvagalleria</h3>
           <div className="design-gallery simple-case-gallery">
             {galleryImages.map(([title,url])=><figure key={url}>
