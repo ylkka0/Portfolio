@@ -81,15 +81,15 @@ const cases = {
     ],
     "images": [
       [
-        "Taidekupla - näkymä 1",
+        "Näkymä 1",
         "https://github.com/user-attachments/assets/322ee75e-afb3-4a62-ab62-b17da68679b7"
       ],
       [
-        "Taidekupla - näkymä 2",
+        "Näkymä 2",
         "https://github.com/user-attachments/assets/3eaac8b4-979e-4160-b229-4ac4b8439e6a"
       ],
       [
-        "Taidekupla - näkymä 3",
+        "Näkymä 3",
         "https://github.com/user-attachments/assets/80ad526a-2148-45c1-9698-a5e9c63261b9"
       ],
       [
@@ -165,7 +165,7 @@ export default function ProjectCasePage({page}: {page: keyof typeof cases}) {
           <div className="design-gallery simple-case-gallery">
             {project.images.map(([title,url])=><figure key={url}>
               <a className="design-gallery-image" href={url} target="_blank" rel="noopener noreferrer" aria-label={title+' - avaa täysikokoisena'}><img src={url} alt={title} loading="lazy" decoding="async"/></a>
-              <figcaption>{title}</figcaption>
+              <figcaption><a href={url} target="_blank" rel="noopener noreferrer" style={{marginTop:0,gap:8}}>{title}<ArrowUpRight size={17} aria-hidden="true"/></a></figcaption>
             </figure>)}
           </div>
         </div>}
