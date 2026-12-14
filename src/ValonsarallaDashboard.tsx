@@ -40,7 +40,7 @@ function GeoReport() {
     <div className="bi-filters">
       <label>AI-alusta<select value={platform} onChange={e=>setPlatform(e.target.value)}><option value="">Kaikki alustat</option>{platforms.map(name=><option key={name}>{name}</option>)}</select></label>
       <label>Hakukysymys<select value={prompt} onChange={e=>setPrompt(e.target.value)}><option value="">Kaikki kysymykset</option>{prompts.map(([id,text])=><option key={id} value={id}>{text}</option>)}</select></label>
-      <button type="button" onClick={()=>{setPlatform('');setPrompt('')}}>Tyhjennä suodattimet</button>
+      <button type="button" onClick={()=>{setPlatform('');setPrompt('')}}>Tyhjennä</button>
     </div>
     <div className="bi-stats"><Stat label="AI-hakutestit" value={filtered.length}/><Stat label="Bränditön näkyvyys" value={percent(nonbranded.reduce((n,row)=>n+row.mentioned,0),nonbranded.length)}/><Stat label="Brändimaininnat" value={percent(filtered.reduce((n,row)=>n+row.mentioned,0),filtered.length)}/><Stat label="Oman sivuston viittaukset" value={filtered.reduce((n,row)=>n+row.websiteCited,0)}/></div>
     <div className="bi-chart-grid"><Bars title="Bränditön näkyvyys alustoittain" rows={bars} max={100} onSelect={label=>setPlatform(platform===label?'':label)} selected={platform}/><Bars title="Ehdokasmaininnat AI-vastauksissa" rows={candidates}/></div>
@@ -71,7 +71,7 @@ function KeywordReport() {
       <label>Hakuintentio<select value={intent} onChange={e=>setIntent(e.target.value)}><option value="">Kaikki intentiot</option><option>Commercial</option><option>Informational</option></select></label>
       <label>Havainnon tyyppi<select value={status} onChange={e=>setStatus(e.target.value)}><option value="">Kaikki tyypit</option>{evidence.map(name=><option key={name}>{name}</option>)}</select></label>
       <label>Avainsanahaku<input type="search" value={search} onChange={e=>setSearch(e.target.value)} placeholder="Hae avainsanaa"/></label>
-      <button type="button" onClick={()=>{setCluster('');setIntent('');setStatus('');setSearch('')}}>Tyhjennä suodattimet</button>
+      <button type="button" onClick={()=>{setCluster('');setIntent('');setStatus('');setSearch('')}}>Tyhjennä</button>
     </div>
     <div className="bi-stats"><Stat label="Avainsanat ja kysymysaiheet" value={rows.length}/><Stat label="Havaitut avainsanat" value={rows.filter(row=>row.evidence==='Havaittu').length}/></div>
     <div className="bi-chart-grid"><Bars title="Avainsanaryhmät" rows={countBy(rows.map(row=>row.cluster))} onSelect={label=>setCluster(cluster===label?'':label)} selected={cluster}/><Bars title="Hakuintentiot" rows={countBy(rows.map(row=>row.intent)).map(row=>({...row,display:row.value+' ('+percent(row.value,rows.length)+')'}))} onSelect={label=>setIntent(intent===label?'':label)} selected={intent}/></div>
