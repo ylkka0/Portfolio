@@ -249,9 +249,13 @@
 .soite-link-card{display:block;min-width:0;color:#e7edf2;text-decoration:none}
 .soite-link-card .design-gallery-image{aspect-ratio:16/10;color:#aebcc6}
 .soite-link-card .design-gallery-image img{width:100%;height:100%;object-fit:cover;object-position:center top}
-.soite-link-title{display:flex;align-items:center;justify-content:flex-start;gap:8px;margin-top:12px;font-size:15px}
+.soite-link-title{display:flex;align-items:center;justify-content:flex-start;gap:8px;margin-top:10px;font-size:13px;color:#c5ced5}
 .soite-link-title svg{flex-shrink:0}
 .soite-link-card:hover .design-gallery-image{border-color:#f6701b}
 .soite-link-card:focus-visible{outline:2px solid #f6701b;outline-offset:4px}
 .soite-link-gallery+.case-caption{margin-top:20px}
 @media(max-width:680px){.soite-link-gallery{grid-template-columns:1fr}}
+
+/* Match Taidekupla captions and links to the Visual Design gallery */
+#taidekupla .simple-case-gallery figcaption,#taidekupla .simple-case-links .project-link{font-size:13px;color:#c5ced5;font-weight:400}
+#taidekupla .simple-case-gallery figcaption{margin-top:10px}
