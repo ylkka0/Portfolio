@@ -36,6 +36,7 @@ function GeoReport() {
   const bars=platforms.map(label=>{const rows=nonbranded.filter(row=>row.platform===label);const mentions=rows.reduce((n,row)=>n+row.mentioned,0);return {label,value:rows.length?mentions/rows.length*100:0,display:percent(mentions,rows.length)};});
   const candidates=countBy(filtered.flatMap(row=>row.candidates));
   return <>
+    <p className="bi-geo-intro">Testasin neljä kysymystä kahdella alustalla ennen varsinaista julkaisua. Kuudessa brändittömässä hakutestissä Valonsaralla mainittiin kerran. Kahdessa brändikohtaisessa haussa yritys mainittiin molemmissa, mutta esim. täsmällisiä yrityskohtaisia hintoja ei saatu.</p>
     <div className="bi-filters">
       <label>AI-alusta<select value={platform} onChange={e=>setPlatform(e.target.value)}><option value="">Kaikki alustat</option>{platforms.map(name=><option key={name}>{name}</option>)}</select></label>
       <label>Hakukysymys<select value={prompt} onChange={e=>setPrompt(e.target.value)}><option value="">Kaikki kysymykset</option>{prompts.map(([id,text])=><option key={id} value={id}>{text}</option>)}</select></label>

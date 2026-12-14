@@ -10,11 +10,11 @@ const metrics = [
 ];
 
 const framework = [
-  { code: 'SEO', title: 'Search Engine Optimization', subtitle: 'Hakukonenäkyvyys', done: 'Kolmen kilpailijan tekninen analyysi, avainsanatutkimus, yksilölliset metatiedot, H1-otsikot, sisäinen linkitys sekä sitemap- ja robots-toteutukset.', next: 'Tuotantosivuston indeksoinnin, hakusijoitusten ja orgaanisen liikenteen seuranta Search Consolessa.' },
-  { code: 'AEO', title: 'Answer Engine Optimization', subtitle: 'Vastauksiin optimoitu sisältö', done: 'Avainsanojen ja asiakkaiden kysymysaiheiden kartoitus sekä palvelukohtaisten sisältöjen suunnittelu vastaamaan tiedontarpeisiin.', next: 'Kysymys-vastaussisältöjen täydentäminen ja vastausten löydettävyyden testaaminen julkaisun jälkeen.' },
-  { code: 'GEO', title: 'Generative Engine Optimization', subtitle: 'Tekoälyn maininnat ja suositukset', done: 'Kahdeksan AI-hakutestiä ChatGPT Searchissa ja Google AI Modessa. Brändimainintojen, suositusten, lähdeviittausten ja vastausten tarkkuuden dokumentointi.', next: 'Samojen hakutestien toistaminen julkaisun jälkeen sekä näkyvyyden muutosten analysointi.' },
-  { code: 'AIO', title: 'AI Optimization', subtitle: 'Tekoälylle ymmärrettävä sisältö', done: 'Selkeä palvelusivurakenne, yhdenmukaiset yritys- ja palvelutiedot sekä jäsennettävä JSON-LD kaikilla kymmenellä HTML-sivulla.', next: 'Yritystietojen oikeellisuuden ja yhdenmukaisuuden varmistaminen sekä AI-vastausten lähteiden seuranta. Rakenteinen data ei takaa AI-näkyvyyttä.' },
-  { code: 'SXO', title: 'Search Experience Optimization', subtitle: 'Käyttäjäkokemus ja konversiot', done: 'Palvelukohtaiset sivut, hinnasto ja yhteydenottopolku sekä suostumukseen perustuvan GA4-analytiikan tekninen valmius.', next: 'Kuvien, suorituskyvyn ja yhteydenottolomakkeen lopullinen testaus sekä yhteydenottojen ja konversioiden mittaaminen.' },
+  { code: 'SEO', title: 'Search Engine Optimization', subtitle: 'Orgaaninen hakukonenäkyvyys ja tekninen löydettävyys.', next: 'Indeksoinnin, hakusijoitusten ja orgaanisen hakuliikenteen seuranta Google Search Consolessa.' },
+  { code: 'AEO', title: 'Answer Engine Optimization', subtitle: 'Sisällön optimointi vastaamaan asiakkaiden kysymyksiin.', next: 'Kysymys-vastaussisältöjen täydentäminen ja vastausten löydettävyyden testaaminen.' },
+  { code: 'GEO', title: 'Generative Engine Optimization', subtitle: 'Näkyvyys, lähdeviittaukset ja suositukset generatiivisissa tekoälyhauissa.', next: 'AI-hakutestien toistaminen julkaisun jälkeen ja näkyvyyden muutosten analysointi.' },
+  { code: 'AIO', title: 'AI Optimization', subtitle: 'Sisällön ja yritystietojen ymmärrettävyys tekoälyjärjestelmille.', next: 'Yritystietojen yhdenmukaisuuden varmistaminen ja tekoälyvastausten oikeellisuuden sekä lähteiden seuranta.' },
+  { code: 'SXO', title: 'Search Experience Optimization', subtitle: 'Käyttäjäkokemus, asiakkaan palvelupolku ja konversiot.', next: 'Suorituskyvyn ja käyttäjäkokemuksen optimointi sekä yhteydenottojen ja konversioiden mittaaminen.' },
 ];
 
 export default function ValonsarallaPage() {
@@ -38,6 +38,23 @@ export default function ValonsarallaPage() {
             </div>
             <p className="case-caption">Projektin analyysikoosteen ja paikallisten testien tuloksia. Luvut kuvaavat työn laajuutta, eivät liikenteen tai myynnin kasvua.</p>
           </div>
+          <section className="case-architecture modern-seo-framework" aria-labelledby="framework-title">
+            <h3 id="framework-title">SEO Framework</h3>
+            <p>Viisi toisiaan tukevaa modernin hakunäkyvyyden osa-aluetta.</p>
+            <div className="framework-list">
+              {framework.map(area => (
+                <article key={area.code} className={'framework-item framework-' + area.code.toLowerCase()}>
+                  <strong className="framework-code">{area.code}</strong>
+                  <div className="framework-content">
+                    <h4>{area.title}</h4>
+                    <p>{area.subtitle}</p>
+                    <h5>Jatkokehitys</h5>
+                    <p>{area.next}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
           <div className="case-architecture">
             <h3>Tekninen toteutus</h3>
             <div className="valonsaralla-methods">
@@ -46,33 +63,6 @@ export default function ValonsarallaPage() {
               <div><h4>03 / GEO &amp; AEO</h4><p>Tekoälyhakujen lähtötilanteen testaus ja dokumentointi. Brändimainintojen, suositusten, lähdeviittausten ja vastausten paikkansapitävyyden analysointi.</p><p className="method-tools"><strong>Työkalut:</strong> ChatGPT Search, Google AI Mode.</p></div>
               <div><h4>04 / Laadunvarmistus ja analytiikka</h4><p>Tekniset SEO- ja suorituskykytarkistukset, SEO-tarkistusten automatisointi, CSV- ja JSON-tulosten tuottaminen sekä analyysien visualisointi Power BI -raportissa. Suostumukseen perustuvan GA4-seurannan tekninen valmistelu.</p><p className="method-tools"><strong>Työkalut:</strong> Lighthouse, Python, Node.js, Power BI, DAX, GA4.</p></div>
             </div>
-          </div>
-          <section className="case-architecture modern-seo-framework" aria-labelledby="framework-title">
-            <h3 id="framework-title">SEO Framework</h3>
-            <p>Viisi toisiaan tukevaa osa-aluetta.</p>
-            <div className="framework-list">
-              {framework.map(area => (
-                <article key={area.code} className={'framework-item framework-' + area.code.toLowerCase()}>
-                  <div className="framework-header">
-                    <strong className="framework-code">{area.code}</strong>
-                    <div><h4>{area.title}</h4><p>{area.subtitle}</p></div>
-                  </div>
-                  <div className="framework-details">
-                    <div><h5>Toteutettu</h5><p>{area.done}</p></div>
-                    <div><h5>Jatkokehitys</h5><p>{area.next}</p></div>
-                  </div>
-                </article>
-              ))}
-            </div>
-          </section>
-          <div className="case-architecture">
-            <h3>Konkreettinen esimerkki - AI-hakujen lähtötilanne</h3>
-            <p>Testasin neljä kysymystä kahdella alustalla ennen varsinaista julkaisua. Kuudessa brändittömässä hakutestissä Valonsaralla mainittiin kerran. Kahdessa brändikohtaisessa haussa yritys mainittiin molemmissa, mutta esim. täsmällisiä yrityskohtaisia hintoja ei saatu.</p>
-            <div className="valonsaralla-baseline">
-              <div><span>Brändittömät haut</span><strong>1 / 6</strong><small>Brändimaininnat</small></div>
-              <div><span>Brändikohtaiset haut</span><strong>2 / 2</strong><small>Brändimaininnat</small></div>
-            </div>
-            <p className="case-caption">Pieni, vaihteleva testiotanta. Ei yleinen näkyvyyspisteytys eikä näyttö optimoinnin vaikutuksesta.</p>
           </div>
           <ValonsarallaDashboard />
           <div className="case-outcome">
