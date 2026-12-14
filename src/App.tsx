@@ -146,7 +146,6 @@ function MasadeskPage() {
               <p>Tavoitteena oli automatisoida tukipyyntöjen alustava luokittelu säilyttäen lopullinen päätöksenteko ihmisellä.</p>
             </div>
             <div className="case-example">
-              <h3>Konkreettinen esimerkki</h3>
               <div className="case-panel">
                 <div className="case-panel-head"><span><span className="status-dot"/> AI CLASSIFICATION SUGGESTION</span><span>DEMO</span></div>
                 <div className="case-panel-body">
@@ -158,8 +157,7 @@ function MasadeskPage() {
                   <div className="case-footer"><Check size={15}/> PENDING HUMAN REVIEW</div>
                 </div>
               </div>
-              <p>AI ei siis antanut perusteettoman korkeaa prioriteettia, vaan tunnisti tietojen riittämättömyyden.</p>
-              <p className="case-caption">Esimerkin ongelmakuvaus on tiivistetty. AI:n luokittelutulos perustuu toteutuneeseen testiin. Paneeli havainnollistaa testitulosta.</p>
+              <p className="case-caption">AI ei siis antanut perusteettoman korkeaa prioriteettia, vaan tunnisti tietojen riittämättömyyden. Esimerkin ongelmakuvaus on tiivistetty.</p>
             </div>
             <div className="case-demo">
               <h3>Demovideo</h3>
