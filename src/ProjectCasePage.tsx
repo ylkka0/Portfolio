@@ -1,4 +1,12 @@
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, FileText } from 'lucide-react';
+
+const soiteImages = import.meta.glob<string>('./images/soite-*.webp', { eager: true, query: '?url', import: 'default' });
+const soiteLinkImages: Record<string, string> = {
+  'Tukea digiasiointiin - Figma-prototyyppi': './images/soite-digiasiointi.webp',
+  'Integrointi - Figma-prototyyppi': './images/soite-integrointi.webp',
+  'Verkkosivutoteutus': './images/soite-verkkosivu.webp',
+  'Kyselytutkimus': './images/soite-kysely.webp',
+};
 
 const cases = {
   "soite": {
@@ -126,7 +134,7 @@ const cases = {
         "https://github.com/user-attachments/assets/fa995d8b-78b1-4c7a-bb48-ed17cbe74607"
       ]
     ],
-    "note": "Itsenäinen ohjelmointiharjoitus. Ei Blizzard Entertainmentin tai World of Warcraftin virallinen projekti."
+    "note": ""
   }
 } as const;
 
@@ -163,7 +171,17 @@ export default function ProjectCasePage({page}: {page: keyof typeof cases}) {
         </div>}
         <div className="case-architecture">
           <h3>Tutustu toteutukseen</h3>
-          <div className="simple-case-links">{project.links.map(([title,url])=><a className="project-link" key={url} href={url} target="_blank" rel="noopener noreferrer">{title} <ArrowUpRight size={17} aria-hidden="true"/></a>)}</div>
+          {page === 'soite' ? <div className="design-gallery soite-link-gallery">
+            {project.links.map(([title,url])=>{
+              const image = soiteImages[soiteLinkImages[title]];
+              return <a className="soite-link-card" key={url} href={url} target="_blank" rel="noopener noreferrer">
+                <div className="design-gallery-image">
+                  {image ? <img src={image} alt="" loading="lazy" decoding="async"/> : <FileText size={42} aria-hidden="true"/>}
+                </div>
+                <span className="soite-link-title">{title}<ArrowUpRight size={17} aria-hidden="true"/></span>
+              </a>;
+            })}
+          </div> : <div className="simple-case-links">{project.links.map(([title,url])=><a className="project-link" key={url} href={url} target="_blank" rel="noopener noreferrer">{title} <ArrowUpRight size={17} aria-hidden="true"/></a>)}</div>}
           {project.note&&<p className="case-caption">{project.note}</p>}
         </div>
       </div>
