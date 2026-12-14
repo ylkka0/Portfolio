@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { ArrowUpRight } from 'lucide-react';
 import { geo, prompts, keywords, seo } from './valonsarallaData';
 
 type Bar = { label: string; value: number; display?: string };
@@ -91,6 +92,6 @@ export default function ValonsarallaDashboard() {
       <h4 className="bi-report-title">{reportTitles[view]}</h4>
       {view===0?<GeoReport/>:view===1?<TechnicalReport/>:<KeywordReport/>}
     </div>
-    {available.length>0&&<div className="bi-originals"><h3>Alkuperäiset Power BI -raportit</h3><p>Kuvakaappaukset itse rakennetuista raporteista.</p><div className="bi-photo-grid">{available.map(photo=><figure key={photo.file}><a href={screenshots[photo.file]} target="_blank" rel="noopener noreferrer"><img src={screenshots[photo.file]} alt={photo.title+' - Power BI -raportti'} loading="lazy"/></a><figcaption>{photo.title} ↗</figcaption></figure>)}</div></div>}
+    {available.length>0&&<div className="bi-originals"><h3>Alkuperäiset Power BI -raportit</h3><p>Kuvakaappaukset itse rakennetuista raporteista.</p><div className="bi-photo-grid">{available.map(photo=><figure key={photo.file}><a href={screenshots[photo.file]} target="_blank" rel="noopener noreferrer"><img src={screenshots[photo.file]} alt={photo.title+' - Power BI -raportti'} loading="lazy"/></a><figcaption style={{display:"flex",alignItems:"center",gap:8}}>{photo.title}<ArrowUpRight size={17} aria-hidden="true"/></figcaption></figure>)}</div></div>}
   </section>;
 }
