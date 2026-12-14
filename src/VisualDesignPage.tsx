@@ -82,7 +82,7 @@ export default function VisualDesignPage() {
                 <a className="design-gallery-image" href={image} target="_blank" rel="noopener noreferrer" aria-label={title + ' - avaa kuva täysikokoisena'}>
                   <img src={image} alt={title} loading="lazy" decoding="async" />
                 </a>
-                <figcaption><a href={image} target="_blank" rel="noopener noreferrer">{title}<ArrowUpRight size={15} aria-hidden="true"/></a></figcaption>
+                <figcaption><a href={image} target="_blank" rel="noopener noreferrer">{title}<ArrowUpRight size={17} aria-hidden="true"/></a></figcaption>
               </figure>;
             })}
           </div>
