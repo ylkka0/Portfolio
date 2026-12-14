@@ -76,7 +76,7 @@ const projects: Project[] = [
     preview: 'https://github.com/user-attachments/assets/36b39f76-40e7-40ba-ba81-e6d428ddcc07',
   },
   {"number":"05","title":"Visual Design & UI","category":"GRAAFINEN SUUNNITTELU","description":"Kokoelma vektorigrafiikkaa: käyttöliittymää, typografiaa, kansisuunnittelua, mainoksia ja julisteita.","technologies":["Adobe Illustrator"],"link":"./visual-design.html","action":"Katso kaikki työt","illustration":"illustrator","preview":new URL("../Adobe Illustrator.imgs/Kurssitehtava 1_Lehtipainatus.png", import.meta.url).href,"short":"Graafinen suunnittelu"},
-  {"number":"06","title":"Mpappa UI","category":"UI / PROTOTYYPPI","description":"Kuvitteellisen pelin käyttöliittymägrafiikkaa ja interaktiivinen Figma-prototyyppi.","technologies":["Figma","UI Design"],"link":"https://www.figma.com/proto/QtoQ1V1p8LAbF7n4c1X9dA/Mpappa?page-id=&node-id=4-6&starting-point-node-id=4%3A6&t=mQ1rwDTWHPIBbQIf-1","action":"Avaa Figma-prototyyppi","illustration":"mpappa","preview":new URL("./images/mpappa.webp", import.meta.url).href,"short":"Pelin käyttöliittymäprototyyppi"},
+  {"number":"06","title":"Mpappa UI","category":"UI / PROTOTYYPPI","description":"Kuvitteellisen pelin käyttöliittymägrafiikkaa ja interaktiivinen Figma-prototyyppi.","technologies":["Figma","UI Design"],"link":"./mpappa.html","action":"Tutustu toteutukseen","illustration":"mpappa","preview":new URL("./images/mpappa.webp", import.meta.url).href,"short":"Pelin käyttöliittymäprototyyppi"},
   {"number":"07","title":"WoW Forever - Fishing Bot","category":"PYTHON / AUTOMAATIO","description":"Python-työpöytäsovellus, jossa yhdistyvät äänipohjainen tapahtumantunnistus ja automaatio. Tämähän on siis Blizzardin tukema luomus.","technologies":["Python","GUI","Tapahtumapohjainen ohjelmointi"],"link":"./fishing-bot.html","action":"Projektin tiedot","illustration":"fishing","preview":"https://github.com/user-attachments/assets/fa995d8b-78b1-4c7a-bb48-ed17cbe74607","short":"Python ja työpöytäautomaatio"},
   {"number":"08","title":"Djatlov.exe","category":"PELIKEHITYS / UNITY","description":"Kahdeksan viikon yksilöprojektina Unitylla toteutettu 3D-kauhudemo.","technologies":["Unity"],"link":"./djatlov.html","action":"Tutustu demoon","illustration":"djatlov","preview":new URL("./images/djatlov-rajattu.png", import.meta.url).href,"short":"Unity-kauhudemo"},
   {"number":"09","title":"kasinonaata.com","category":"WEB-KEHITYS / KESKENERÄINEN","description":"Keskeneräinen verkkosivuston kehitysprojekti.","technologies":["Web-kehitys"],"link":"https://www.kasinonaata.com/","action":"Avaa sivusto","illustration":"kasinonaata","preview":new URL("./images/kasinonaata.webp", import.meta.url).href,"short":"Keskeneräinen verkkosivusto"},
@@ -220,7 +220,7 @@ function App() {
     return () => window.cancelAnimationFrame(frame);
   }, []);
 
-  const isProjectPage = page === 'masadesk' || page === 'valonsaralla' || page === 'visual-design' || page === 'soite' || page === 'taidekupla' || page === 'fishing-bot' || page === 'pilkki-1999' || page === 'djatlov';
+  const isProjectPage = page === 'masadesk' || page === 'valonsaralla' || page === 'visual-design' || page === 'soite' || page === 'taidekupla' || page === 'fishing-bot' || page === 'pilkki-1999' || page === 'djatlov' || page === 'mpappa';
   const homeAnchor = (id: string) => (isProjectPage ? './index.html' : '') + '#' + id;
   const [projectsOpen, setProjectsOpen] = useState(false);
   const [activeProject, setActiveProject] = useState(0);
@@ -246,7 +246,7 @@ function App() {
       </header>
 
       <main>
-        {page === "masadesk" ? <MasadeskPage /> : page === "valonsaralla" ? <ValonsarallaPage /> : page === "visual-design" ? <VisualDesignPage /> : page === "soite" || page === "taidekupla" || page === "fishing-bot" || page === "pilkki-1999" || page === "djatlov" ? <ProjectCasePage page={page} /> : <>
+        {page === "masadesk" ? <MasadeskPage /> : page === "valonsaralla" ? <ValonsarallaPage /> : page === "visual-design" ? <VisualDesignPage /> : page === "soite" || page === "taidekupla" || page === "fishing-bot" || page === "pilkki-1999" || page === "djatlov" || page === "mpappa" ? <ProjectCasePage page={page} /> : <>
         <section id="alku" className="hero container">
           <div className="hero-copy"><p style={{ fontSize: 13, color: "#FFFFFF", letterSpacing: "0.16em", marginBottom: 20 }}>AI FIRST</p><h1>Web Development.<br/>Digital Design.<br/>Modern SEO &amp; Marketing.</h1></div><a className="hero-scroll" href="#minusta">( &nbsp; scrollaa alas &nbsp; ) <ArrowDown size={12}/></a>
         </section>

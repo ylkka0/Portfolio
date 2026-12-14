@@ -213,6 +213,22 @@ const cases = {
       ]
     ],
     "note": ""
+  },
+  "mpappa": {
+    "title": "Mpappa UI",
+    "color": "mpappa",
+    "intro": "Kuvitteellisen pelin käyttöliittymägrafiikkaa ja interaktiivinen Figma-prototyyppi.",
+    "tech": "Figma · UI Design",
+    "sections": [
+      ["Projektin tavoite", "Pelin käyttöliittymän visuaalinen suunnittelu ja interaktiivinen prototypointi Figmassa."]
+    ],
+    "links": [
+      ["Avaa Figma-prototyyppi", "https://www.figma.com/proto/QtoQ1V1p8LAbF7n4c1X9dA/Mpappa?page-id=&node-id=4-6&starting-point-node-id=4%3A6&t=mQ1rwDTWHPIBbQIf-1"]
+    ],
+    "images": [
+      ["Asetusvalikko", new URL("./images/mpappa.webp", import.meta.url).href]
+    ],
+    "note": ""
   }
 } as const;
 
@@ -242,7 +258,7 @@ export default function ProjectCasePage({page}: {page: keyof typeof cases}) {
         <div className="case-example simple-case-preview">
           <a href={project.images[0][1]} target="_blank" rel="noopener noreferrer" aria-label="Avaa projektikuva täysikokoisena"><img src={project.images[0][1]} alt={project.images[0][0]} decoding="async" /></a>
         </div>
-        {page !== 'pilkki-1999' && page !== 'djatlov' && <div className="case-architecture">
+        {page !== 'pilkki-1999' && page !== 'djatlov' && page !== 'mpappa' && <div className="case-architecture">
           <h3>Toteutus</h3>
           <div className="valonsaralla-methods">
             {project.sections.slice(1).map(([title,description])=><div key={title}><h4>{title}</h4><p>{description}</p></div>)}
