@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import ValonsarallaPage from './ValonsarallaPage';
 import VisualDesignPage from './VisualDesignPage';
 import ProjectCasePage from './ProjectCasePage';
@@ -135,7 +135,7 @@ function ProjectVisual({ kind }: { kind: string }) {
 function MasadeskPage() {
   return (
     <>
-      <div className="container case-back"><a href="./index.html#projektit">← Takaisin projekteihin</a></div>
+      <div className="container case-back"><a href="./#projektit">← Takaisin projekteihin</a></div>
         <section id="masadesk" className="section case-section">
           <div className="container case-layout masadesk-case">
             <div className="case-intro">
@@ -207,6 +207,19 @@ function MasadeskPage() {
 
 function App() {
   const page = document.getElementById('root')?.dataset.page;
+  // React renders the anchor targets after the initial document navigation.
+  // Restore the requested section once the initial layout is mounted.
+  useEffect(() => {
+    const hash = window.location.hash.slice(1);
+    if (!hash) return;
+    let id: string;
+    try { id = decodeURIComponent(hash); } catch { return; }
+    const frame = window.requestAnimationFrame(() => {
+      document.getElementById(id)?.scrollIntoView({ behavior: 'instant', block: 'start' });
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, []);
+
   const isProjectPage = page === 'masadesk' || page === 'valonsaralla' || page === 'visual-design' || page === 'soite' || page === 'taidekupla' || page === 'fishing-bot' || page === 'pilkki-1999' || page === 'djatlov';
   const homeAnchor = (id: string) => (isProjectPage ? './index.html' : '') + '#' + id;
   const [projectsOpen, setProjectsOpen] = useState(false);

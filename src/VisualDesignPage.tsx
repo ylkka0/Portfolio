@@ -67,7 +67,7 @@ const works = [
 export default function VisualDesignPage() {
   return (
     <>
-      <div className="container case-back"><a href="./index.html#projektit">← Takaisin projekteihin</a></div>
+      <div className="container case-back"><a href="./#projektit">← Takaisin projekteihin</a></div>
       <section id="visual-design" className="section case-section">
         <div className="container case-layout masadesk-case visual-design-case">
           <div className="case-intro">
