@@ -135,7 +135,7 @@ function ProjectVisual({ kind }: { kind: string }) {
 function MasadeskPage() {
   return (
     <>
-      <div className="container case-back"><a href="./#projektit">← Takaisin projekteihin</a></div>
+      <div className="container case-back"><a href="./#projektit">← Takaisin</a></div>
         <section id="masadesk" className="section case-section">
           <div className="container case-layout masadesk-case">
             <div className="case-intro">

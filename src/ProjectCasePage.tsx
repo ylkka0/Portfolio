@@ -229,7 +229,7 @@ export default function ProjectCasePage({page}: {page: keyof typeof cases}) {
       ? [['Kehitystä', developmentImage], ...project.images.slice(1)]
       : project.images;
   return <>
-    <div className="container case-back"><a href="./#projektit">← Takaisin projekteihin</a></div>
+    <div className="container case-back"><a href="./#projektit">← Takaisin</a></div>
     <section id={page} className="section case-section">
       <div className="container case-layout masadesk-case simple-project-case">
         <div className="case-intro">

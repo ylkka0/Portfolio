@@ -20,7 +20,7 @@ const framework = [
 export default function ValonsarallaPage() {
   return (
     <>
-      <div className="container case-back"><a href="./#projektit">← Takaisin projekteihin</a></div>
+      <div className="container case-back"><a href="./#projektit">← Takaisin</a></div>
       <section id="valonsaralla" className="section case-section">
         <div className="container case-layout masadesk-case valonsaralla-case">
           <div className="case-intro">
