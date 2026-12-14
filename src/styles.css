@@ -157,9 +157,9 @@
 .bi-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px;padding-bottom:14px;border-bottom:1px solid #ffffff18}
 .bi-dashboard button,.bi-dashboard select,.bi-dashboard input{font:inherit;color:#e4e9ec;background:#10171d;border:1px solid #ffffff25;border-radius:5px}
 .bi-dashboard button{cursor:pointer;padding:9px 13px;font-size:13px}
-.bi-dashboard button[aria-pressed=true]{border-color:#83c69a;color:#c5f0d2;background:#83c69a14}
-.bi-dashboard button:hover{border-color:#83c69a}
-.bi-dashboard :is(button,select,input):focus-visible{outline:2px solid #83c69a;outline-offset:3px}
+.bi-dashboard button[aria-pressed=true]{border-color:#e6d2a2;color:#e6d2a2;background:#e6d2a214}
+.bi-dashboard button:hover{border-color:#e6d2a2}
+.bi-dashboard :is(button,select,input):focus-visible{outline:2px solid #e6d2a2;outline-offset:3px}
 .bi-report-title{font-size:24px;font-weight:400;margin:0 0 18px}
 .bi-filters{display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin-bottom:20px}
 .bi-filters label{display:grid;gap:6px;flex:1 1 190px;min-width:0;font-size:12px;color:#c5ced5}
@@ -167,7 +167,7 @@
 .bi-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin-bottom:16px}
 .bi-stat{border:1px solid #ffffff18;background:#10171d;padding:15px;display:grid;gap:8px;border-radius:5px}
 .bi-stat span{font-size:12px;color:#b9c3cb}
-.bi-stat strong{font:400 28px/1.1 Arial;color:#b4dfbd}
+.bi-stat strong{font:400 28px/1.1 Arial;color:#e6d2a2}
 .bi-chart-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .bi-panel{border:1px solid #ffffff18;background:#10171d;border-radius:6px;min-width:0;padding:16px}
 .bi-panel h4{font-size:15px;font-weight:500;margin:0 0 16px}
@@ -175,7 +175,7 @@
 .bi-dashboard .bi-bar{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(36px,1fr) auto;align-items:center;gap:9px;min-width:0;text-align:left;width:100%;font-size:12px;padding:5px 0;background:none;border:0}
 .bi-bar-label{overflow-wrap:anywhere;line-height:1.35}
 .bi-track{display:block;height:10px;border-radius:2px;background:#ffffff0b;overflow:hidden}
-.bi-track>span{display:block;height:100%;background:#75a48d;border-radius:2px}
+.bi-track>span{display:block;height:100%;background:#e6d2a2;border-radius:2px}
 .bi-bar-value{white-space:nowrap;font-variant-numeric:tabular-nums;color:#c5ced5}
 .bi-table-wrap{overflow:auto;max-height:370px;margin-top:16px;border:1px solid #ffffff18;border-radius:6px;background:#10171d}
 .bi-table{border-collapse:collapse;width:100%;font-size:12px;text-align:left;white-space:nowrap}
