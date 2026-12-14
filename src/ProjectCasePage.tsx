@@ -240,7 +240,19 @@ export default function ProjectCasePage({page}: {page: keyof typeof cases}) {
     const url = djatlovImages['./images/dja' + number + '.webp'];
     return url ? [['Näkymä ' + (index + 1), url] as const] : [];
   });
-  const galleryImages: ReadonlyArray<readonly [string, string]> = page === 'djatlov' ? djatlovGallery
+  const mpappaImages = import.meta.glob<string>('./images/mpappa[1234].webp', { eager: true, query: '?url', import: 'default' });
+  const mpappaWorks = [
+    ['Päävalikko', './images/mpappa3.webp'],
+    ['Saavutusvalikko', './images/mpappa1.webp'],
+    ['Kauppa', './images/mpappa4.webp'],
+    ['Karttavalikko', './images/mpappa2.webp']
+  ] as const;
+  const mpappaGallery: ReadonlyArray<readonly [string, string]> = mpappaWorks.flatMap(([title, file]) => {
+    const url = mpappaImages[file];
+    return url ? [[title, url] as const] : [];
+  });
+  const galleryImages: ReadonlyArray<readonly [string, string]> = page === 'mpappa' ? mpappaGallery
+    : page === 'djatlov' ? djatlovGallery
     : page === 'pilkki-1999' && developmentImage
       ? [['Kehitystä', developmentImage], ...project.images.slice(1)]
       : project.images;
