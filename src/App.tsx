@@ -187,14 +187,14 @@ function MasadeskPage() {
             </div>
             <div className="case-outcome">
               <h3>Lopputulos</h3>
-              <p>Toteutin toimivan proof of conceptin, jossa paikallinen kielimalli analysoi Freshdesk-tukipyynnön ja luokitteluehdotus tallennettiin onnistuneesti yksityiseksi muistiinpanoksi.</p>
+              <p>Paikallinen kielimalli analysoi Freshdesk-tukipyynnön ja luokitteluehdotus tallennettiin onnistuneesti yksityiseksi muistiinpanoksi.</p>
               <p>Lisäksi testasin ajastettua tikettihakua, vastausten validointia ja duplikaattimuistiinpanojen tunnistusta.</p>
-              <p>Projekti osoittaa, miten olemassa olevia järjestelmiä voidaan yhdistää paikalliseen tekoälyyn kevyellä automaatioratkaisulla.</p>
+              <p>Projekti siis osoittaa, miten olemassa olevia järjestelmiä voidaan yhdistää paikalliseen tekoälyyn kevyellä automaatioratkaisulla.</p>
             </div>
             <div className="case-learning">
-              <h3>Mitä opin?</h3>
-              <p>Projektissa kehitin osaamistani REST API -integraatioissa, n8n-työnkuluissa, Docker-ympäristöissä ja paikallisten kielimallien hyödyntämisessä.</p>
-              <p>Keskeinen oppi oli, että toimiva AI-integraatio vaatii kielimallin lisäksi huolellista tiedonkäsittelyä, vastausten validointia ja virhetilanteiden huomioimista.</p>
+              <h3>No opittiinko tästä jotain?</h3>
+              <p>REST API -integraatioista, n8n-työnkuluista, Docker-ympäristöstä ja paikallisten kielimallien hyödyntämisestä tuli kehitystä.</p>
+              <p>Huomasin kuitenkin, että toimiva AI-integraatio vaatii kielimallin lisäksi paljon huolellista tiedonkäsittelyä ja virhetilanteiden huomioimista.</p>
             </div>
             <p className="case-disclaimer">Projektin rajaus: Tekninen proof of concept. Tuotantokäyttöä tai mitattuja ajansäästöjä ei ole osoitettu.</p>
           </div>
