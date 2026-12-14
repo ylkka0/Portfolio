@@ -85,6 +85,25 @@ export default function ValonsarallaPage() {
             <p>Projektissa yhdistin verkkokehityksen, teknisen SEO:n, kilpailijadatan analysoinnin ja AI-hakujen arvioinnin samaan kokonaisuuteen.</p>
             <p>Keskeinen oppi oli erottaa tekninen julkaisukunto, tekoälyhakujen lähtötilanne ja myöhemmin mitattavat liiketoimintatulokset toisistaan.</p>
           </div>
+          <section className="case-architecture" aria-labelledby="google-ai-update">
+            <h3 id="google-ai-update"><span style={{color:'#4285F4'}}>G</span><span style={{color:'#EA4335'}}>o</span><span style={{color:'#FBBC05'}}>o</span><span style={{color:'#4285F4'}}>g</span><span style={{color:'#34A853'}}>l</span><span style={{color:'#EA4335'}}>e</span> AI Search - päivitys 12/2026</h3>
+            <p>Google laajensi joulukuussa 2026 AI Overviews- ja AI Mode -raportointia sekä täydensi tekoälyhakujen optimointiohjeistusta.</p>
+            <div className="valonsaralla-methods">
+              <div><h4>Sisältö &amp; löydettävyys</h4><p>Omaperäinen, hyödyllinen sisältö, asiantuntijuus, tekninen SEO ja laadukas kuva- ja videosisältö tukevat löydettävyyttä myös tekoälyhauissa.</p></div>
+              <div><h4>AI Search Analytics</h4><p>AI-hakujen näyttökerrat, klikkaukset ja CTR. Aihekohtaisten hakuryhmien ja näyttöosuuksien raportointi otetaan käyttöön asteittain.</p></div>
+              <div><h4>Cross-platform visibility</h4><p>Verkkosivuston ja vahvistettujen sosiaalisen median tilien, kuten Instagramin, hakunäkyvyyden seuranta. Yhdistetyt raportit laajenevat asteittain.</p></div>
+              <div><h4>API &amp; Automation</h4><p>9.12.2026 julkaistu Search Console API -uudistus mahdollistaa AI-hakudatan ohjelmallisen keräämisen parametrilla <code>scope: generativeAi</code>. Yksittäisiä hakukysymyksiä tai keskimääräistä hakusijoitusta ei palauteta.</p></div>
+            </div>
+            <div style={{marginTop:28,paddingTop:20,borderTop:'1px solid #ffffff19'}}>
+              <h4 style={{fontWeight:500,margin:'0 0 10px'}}>Valonsaralla - jatkokehitys</h4>
+              <p>Suunnitelmana on yhdistää Search Console API analytiikkaratkaisuun ja kehittää MCP-pohjainen SEO-agentti AI-hakunäkyvyyden seurantaan, data-analyysiin ja SEO-kehitysehdotusten tuottamiseen julkaisun jälkeen.</p>
+              <p className="case-caption">Lähteet: Google Search Central, joulukuu 2026.<br/>
+                <a style={{textDecoration:'underline'}} href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener noreferrer">AI-hakuoptimoinnin ohjeistus</a> ·{' '}
+                <a style={{textDecoration:'underline'}} href="https://developers.google.com/search/blog/2026/12/search-generative-ai-insights" target="_blank" rel="noopener noreferrer">Search Consolen AI-raportit (1.12.)</a> ·{' '}
+                <a style={{textDecoration:'underline'}} href="https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms" target="_blank" rel="noopener noreferrer">API-uudistus (9.12.)</a>
+              </p>
+            </div>
+          </section>
           <p className="case-disclaimer">Projektin rajaus: Julkaisua edeltävä analyysi ja toteutus. Hakusijoitusten, orgaanisen liikenteen tai myynnin kasvua ei ole osoitettu. Paikallinen tarkistus ei ole kattava SEO-, saavutettavuus- tai suorituskykyauditointi.</p>
         </div>
       </section>
