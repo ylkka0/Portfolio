@@ -218,6 +218,10 @@ const cases = {
 
 export default function ProjectCasePage({page}: {page: keyof typeof cases}) {
   const project = cases[page];
+  const developmentImage = import.meta.glob<string>('./images/juuh.png', { eager: true, query: '?url', import: 'default' })['./images/juuh.png'];
+  const galleryImages: ReadonlyArray<readonly [string, string]> = page === 'pilkki-1999' && developmentImage
+    ? [['Kehitystä', developmentImage], ...project.images.slice(1)]
+    : project.images;
   return <>
     <div className="container case-back"><a href="./index.html#projektit">← Takaisin projekteihin</a></div>
     <section id={page} className="section case-section">
@@ -241,7 +245,7 @@ export default function ProjectCasePage({page}: {page: keyof typeof cases}) {
         {project.images.length>1&&<div className="case-architecture">
           <h3>Kuvagalleria</h3>
           <div className="design-gallery simple-case-gallery">
-            {project.images.map(([title,url])=><figure key={url}>
+            {galleryImages.map(([title,url])=><figure key={url}>
               <a className="design-gallery-image" href={url} target="_blank" rel="noopener noreferrer" aria-label={title+' - avaa täysikokoisena'}><img src={url} alt={title} loading="lazy" decoding="async"/></a>
               <figcaption><a href={url} target="_blank" rel="noopener noreferrer" style={{marginTop:0,gap:8}}>{title}<ArrowUpRight size={17} aria-hidden="true"/></a></figcaption>
             </figure>)}
