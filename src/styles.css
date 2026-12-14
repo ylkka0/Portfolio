@@ -210,3 +210,6 @@
 
 /* Breathing room before each technical method's tools */
 .valonsaralla-methods .method-tools{margin-top:12px}
+
+/* Distinguish the Google AI Search examples from the main copy */
+.valonsaralla-case section[aria-labelledby="google-ai-update"] p:has(> em){font-size:13px;color:#a6b8bf;line-height:1.75}
