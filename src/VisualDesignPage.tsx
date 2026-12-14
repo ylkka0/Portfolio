@@ -31,10 +31,6 @@ const works = [
     "Soite - koulutusmainos"
   ],
   [
-    "SOITE_koulutus_Mainos_h.png",
-    "Soite - koulutusmainos, toinen versio"
-  ],
-  [
     "mentorimainos.png",
     "Mentorimainos"
   ],
@@ -61,6 +57,14 @@ const works = [
   [
     "Leiska.png",
     "Leiska"
+  ],
+  [
+    "10min.png",
+    "10min"
+  ],
+  [
+    "kansis.png",
+    "Kansis"
   ]
 ];
 
