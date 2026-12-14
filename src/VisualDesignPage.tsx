@@ -35,10 +35,6 @@ const works = [
     "Mentorimainos"
   ],
   [
-    "Kansi.png",
-    "Kansi"
-  ],
-  [
     "Kansisuunnittelu_1.png",
     "Kansisuunnittelu 1"
   ],
@@ -77,7 +73,6 @@ export default function VisualDesignPage() {
           <div className="case-intro">
             <h1><span className="project-name" data-project="illustrator">Visual Design <span className="project-name-amp">&amp;</span> <span className="project-name-ui">UI</span></span></h1>
             <p>Kokoelma vektorigrafiikkaa: käyttöliittymää, typografiaa, kansisuunnittelua, mainoksia ja julisteita.</p>
-            <p className="case-technologies">Adobe Illustrator · Visual Design · UI</p>
           </div>
           <div className="design-gallery">
             {works.map(([file,title]) => {
