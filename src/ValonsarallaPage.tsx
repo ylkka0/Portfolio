@@ -65,15 +65,9 @@ export default function ValonsarallaPage() {
             </div>
           </div>
           <ValonsarallaDashboard />
-          <div className="case-outcome">
-            <h3>Lopputulos</h3>
-            <p>Verkkosivuston esikatseluversio, tekninen SEO-pohja, dokumentoitu AI-hakujen lähtötilanne ja kolmisivuinen Power BI -raportti.</p>
-            <p>Paikallisessa tarkistuksessa 11.12.2026 kaikki kymmenen HTML-sivua sisälsivät otsikon, metakuvauksen ja yhden H1-otsikon. JSON-LD oli jäsennettävissä kaikilla kymmenellä sivulla. Testissä ei löytynyt sen määrittelemiä virheitä.</p>
-          </div>
-          <div className="case-learning">
-            <h3>Mitä opin?</h3>
-            <p>Projektissa yhdistin verkkokehityksen, teknisen SEO:n, kilpailijadatan analysoinnin ja AI-hakujen arvioinnin samaan kokonaisuuteen.</p>
-            <p>Keskeinen oppi oli erottaa tekninen julkaisukunto, tekoälyhakujen lähtötilanne ja myöhemmin mitattavat liiketoimintatulokset toisistaan.</p>
+          <div className="case-architecture">
+            <h3>Tulokset &amp; vaikuttavuus</h3>
+            <p>Tulossa kun dataa on kerätty tarpeeksi.</p>
           </div>
           <section className="case-architecture" aria-labelledby="google-ai-update">
             <h3 id="google-ai-update"><span style={{color:'#4285F4'}}>G</span><span style={{color:'#EA4335'}}>o</span><span style={{color:'#FBBC05'}}>o</span><span style={{color:'#4285F4'}}>g</span><span style={{color:'#34A853'}}>l</span><span style={{color:'#EA4335'}}>e</span> AI Search - päivitys 12/2026</h3>
