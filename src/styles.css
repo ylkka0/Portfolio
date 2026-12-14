@@ -264,3 +264,16 @@
 #djatlov .design-gallery-image{aspect-ratio:16/9}
 #djatlov .design-gallery-image img{object-fit:cover}
 #djatlov .simple-case-gallery figcaption{margin-top:10px}
+
+/* Larger desktop project dropdown, with viewport-safe scrolling */
+@media(min-width:681px){
+  .project-nav .dropdown-wrap{width:min(712.5px,calc(100vw - 40px))}
+  .project-dropdown{max-height:min(700px,calc(100dvh - 110px))}
+  .dropdown-list{max-height:min(687.5px,calc(100dvh - 120px))}
+  .dropdown-list a{padding:15px;gap:6px}
+  .dropdown-list strong{font-size:17.5px}
+  .dropdown-list small,.dropdown-preview p{font-size:15px}
+  .dropdown-preview{max-height:450px;gap:10px}
+  .dropdown-preview .project-visual{min-height:250px}
+  .dropdown-preview .visual-image img{max-height:350px}
+}
