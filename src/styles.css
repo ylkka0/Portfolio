@@ -215,3 +215,7 @@
 
 /* Distinguish the Google AI Search examples from the main copy */
 .valonsaralla-case section[aria-labelledby="google-ai-update"] p:has(> em){font-size:13px;color:#a6b8bf;line-height:1.75}
+
+/* Match BI reset button height and baseline to adjacent filter controls */
+.bi-filters select,.bi-filters input,.bi-filters>button{box-sizing:border-box;height:38px;min-height:38px;line-height:18px;margin:0}
+.bi-filters>button{align-self:flex-end;padding:0 13px;flex-shrink:0}
