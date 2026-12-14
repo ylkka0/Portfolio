@@ -236,7 +236,7 @@ export default function ProjectCasePage({page}: {page: keyof typeof cases}) {
         <div className="case-example simple-case-preview">
           <a href={project.images[0][1]} target="_blank" rel="noopener noreferrer" aria-label="Avaa projektikuva täysikokoisena"><img src={project.images[0][1]} alt={project.images[0][0]} decoding="async" /></a>
         </div>
-        {page !== 'pilkki-1999' && <div className="case-architecture">
+        {page !== 'pilkki-1999' && page !== 'djatlov' && <div className="case-architecture">
           <h3>Toteutus</h3>
           <div className="valonsaralla-methods">
             {project.sections.slice(1).map(([title,description])=><div key={title}><h4>{title}</h4><p>{description}</p></div>)}
