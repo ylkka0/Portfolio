@@ -233,3 +233,13 @@
 .design-gallery a:focus-visible{outline:2px solid #92c761;outline-offset:3px}
 @media(max-width:800px){.design-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.design-gallery{grid-template-columns:1fr;gap:22px}}
+
+/* Shared layout for Soite, Taidekupla and Fishing Bot */
+.simple-case-preview{min-width:0}
+.simple-case-preview a{display:block}
+.simple-case-preview img{display:block;width:100%;max-height:420px;object-fit:contain;object-position:center}
+.simple-case-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+.simple-case-gallery figcaption{font-size:13px;color:#c5ced5;margin-top:8px}
+.simple-case-links{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.simple-case-links+.case-caption{margin-top:20px}
+@media(max-width:680px){.simple-case-gallery{grid-template-columns:1fr}}

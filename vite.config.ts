@@ -5,6 +5,6 @@ export default defineConfig({
   plugins: [react()],
   base: './',
   build: {
-    rollupOptions: { input: { main: 'index.html', masadesk: 'masadesk.html', valonsaralla: 'valonsaralla.html', visualDesign: 'visual-design.html' } },
+    rollupOptions: { input: { main: 'index.html', masadesk: 'masadesk.html', valonsaralla: 'valonsaralla.html', visualDesign: 'visual-design.html', soite: 'soite.html', taidekupla: 'taidekupla.html', fishingBot: 'fishing-bot.html' } },
   },
 });

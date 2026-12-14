@@ -1,0 +1,172 @@
+import { ArrowUpRight } from 'lucide-react';
+
+const cases = {
+  "soite": {
+    "title": "Soite - Tukea digiasiointiin",
+    "color": "soite",
+    "intro": "Keski-Pohjanmaan hyvinvointialueen ikääntyneille suunnatun digiasioinnin tukipalvelun prototyyppi ja verkkosivusto.",
+    "tech": "Figma · UX · Palvelumuotoilu · Saavutettavuus",
+    "sections": [
+      [
+        "Projektin tavoite",
+        "Asiakaslähtöinen ja saavutettava tietopaketti digitaaliseen asiointiin ja palveluiden käyttöön. Tavoitteena oli edistää digipalveluiden käyttöä ikääntyneiden keskuudessa."
+      ],
+      [
+        "01 / Digiasioinnin tuki",
+        "Tukea digiasiointiin -sivuston suunnittelu ja prototypointi. Figma-prototyyppi on optimoitu tablet-näkymään."
+      ],
+      [
+        "02 / Palveluiden integrointi",
+        "Ulkoistettujen palveluiden integroinnin suunnittelu white label -ratkaisuna. Erillinen Figma-prototyyppi havainnollistaa integraatiota."
+      ]
+    ],
+    "links": [
+      [
+        "Tukea digiasiointiin - Figma-prototyyppi",
+        "https://www.figma.com/proto/ouxr4ZJgPXTLJzoYnh4da6/Digituki?node-id=4-5&t=CSm8PA1ICojNyj8w-1&scaling=contain&content-scaling=fixed&page-id=0%3A1"
+      ],
+      [
+        "Integrointi - Figma-prototyyppi",
+        "https://www.figma.com/proto/hIA708s4iNAphiygftYidF/Integrointi?node-id=1-7&p=f&t=erJaLX7pGuWDPhZI-1&scaling=contain&content-scaling=fixed&page-id=1%3A4"
+      ],
+      [
+        "Verkkosivutoteutus",
+        "http://www.haagahelia.www66.zoner-asiakas.fi/matti.yli-hukka/"
+      ],
+      [
+        "Kyselytutkimus",
+        "https://forms.gle/w7zsg5mbGomfjQz9A"
+      ]
+    ],
+    "images": [
+      [
+        "Digisoite",
+        "https://github.com/user-attachments/assets/a9aced46-303d-44be-9c2f-c180c58654f0"
+      ]
+    ],
+    "note": "Figma-prototyyppiä kannattaa tarkastella Fill Screen -asetuksella."
+  },
+  "taidekupla": {
+    "title": "Taidekupla",
+    "color": "taide",
+    "intro": "Kolmen hengen tiimissä kehitetty algoritmeihin nojautuva WordPress-pohjainen taideyhteisö.",
+    "tech": "WordPress · SEO · Analytiikka · WPForms · Palvelumuotoilu",
+    "sections": [
+      [
+        "Projektin tavoite",
+        "Taideyhteisön kehittäminen käyttäjäymmärryksen ja palvelumuotoilun pohjalta."
+      ],
+      [
+        "01 / Palvelumuotoilu",
+        "Asiakasymmärrys, pivotointi, markkinointi, testaus ja palvelun iteratiivinen kehittäminen."
+      ],
+      [
+        "02 / Tekninen toteutus",
+        "WordPress-verkkosivusto, hakukoneoptimointi, analytiikka, WPForms-lomakkeet ja dynaaminen kartta."
+      ]
+    ],
+    "links": [
+      [
+        "Avaa Taidekupla.fi",
+        "https://www.taidekupla.fi/"
+      ]
+    ],
+    "images": [
+      [
+        "Taidekupla - näkymä 1",
+        "https://github.com/user-attachments/assets/322ee75e-afb3-4a62-ab62-b17da68679b7"
+      ],
+      [
+        "Taidekupla - näkymä 2",
+        "https://github.com/user-attachments/assets/3eaac8b4-979e-4160-b229-4ac4b8439e6a"
+      ],
+      [
+        "Taidekupla - näkymä 3",
+        "https://github.com/user-attachments/assets/80ad526a-2148-45c1-9698-a5e9c63261b9"
+      ],
+      [
+        "Profiilinäkymä",
+        "https://github.com/user-attachments/assets/cf2fc2a8-a875-4eed-a81d-bd5f14c08d5b"
+      ]
+    ],
+    "note": ""
+  },
+  "fishing-bot": {
+    "title": "WoW Forever - Fishing Bot",
+    "color": "fishing",
+    "intro": "Pythonilla toteutettu henkilökohtainen työpöytäsovellus kalastuksen automatisointiin.",
+    "tech": "Python · GUI · Tapahtumapohjainen ohjelmointi · Automaatio",
+    "sections": [
+      [
+        "Projektin tavoite",
+        "Työpöytäautomaation, tapahtumapohjaisen ohjelmoinnin ja käyttäjän säädettävissä olevan Python-sovelluksen kehittäminen."
+      ],
+      [
+        "01 / Tapahtumantunnistus",
+        "Äänipohjainen tapahtumantunnistus ja automaatiologiikka osana reaaliaikaista työnkulkua."
+      ],
+      [
+        "02 / Käyttöliittymä ja asetukset",
+        "Suomenkielinen graafinen käyttöliittymä, säädettävät reagointiviiveet, ajoituslogiikka ja automaatioasetukset."
+      ]
+    ],
+    "links": [
+      [
+        "Projektin dokumentaatio",
+        "https://github.com/ylkka0/Portfolio/blob/main/WoW-Forever-Fishing-Bot.md"
+      ],
+      [
+        "GitHub-julkaisu",
+        "https://github.com/ylkka0/Portfolio/releases/latest"
+      ]
+    ],
+    "images": [
+      [
+        "Fishing Bot - käyttöliittymä",
+        "https://github.com/user-attachments/assets/fa995d8b-78b1-4c7a-bb48-ed17cbe74607"
+      ]
+    ],
+    "note": "Itsenäinen ohjelmointiharjoitus. Ei Blizzard Entertainmentin tai World of Warcraftin virallinen projekti."
+  }
+} as const;
+
+export default function ProjectCasePage({page}: {page: keyof typeof cases}) {
+  const project = cases[page];
+  return <>
+    <div className="container case-back"><a href="./index.html#projektit">← Takaisin projekteihin</a></div>
+    <section id={page} className="section case-section">
+      <div className="container case-layout masadesk-case simple-project-case">
+        <div className="case-intro">
+          <h1><span className="project-name" data-project={project.color}>{project.title}</span></h1>
+          <p>{project.intro}</p>
+          <p className="case-technologies">{project.tech}</p>
+          <h3>{project.sections[0][0]}</h3>
+          <p>{project.sections[0][1]}</p>
+        </div>
+        <div className="case-example simple-case-preview">
+          <a href={project.images[0][1]} target="_blank" rel="noopener noreferrer" aria-label="Avaa projektikuva täysikokoisena"><img src={project.images[0][1]} alt={project.images[0][0]} decoding="async" /></a>
+        </div>
+        <div className="case-architecture">
+          <h3>Toteutus</h3>
+          <div className="valonsaralla-methods">
+            {project.sections.slice(1).map(([title,description])=><div key={title}><h4>{title}</h4><p>{description}</p></div>)}
+          </div>
+        </div>
+        {project.images.length>1&&<div className="case-architecture">
+          <h3>Kuvagalleria</h3>
+          <div className="design-gallery simple-case-gallery">
+            {project.images.map(([title,url])=><figure key={url}>
+              <a className="design-gallery-image" href={url} target="_blank" rel="noopener noreferrer" aria-label={title+' - avaa täysikokoisena'}><img src={url} alt={title} loading="lazy" decoding="async"/></a>
+              <figcaption>{title}</figcaption>
+            </figure>)}
+          </div>
+        </div>}
+        <div className="case-architecture">
+          <h3>Tutustu toteutukseen</h3>
+          <div className="simple-case-links">{project.links.map(([title,url])=><a className="project-link" key={url} href={url} target="_blank" rel="noopener noreferrer">{title} <ArrowUpRight size={17} aria-hidden="true"/></a>)}</div>
+          {project.note&&<p className="case-caption">{project.note}</p>}
+        </div>
+      </div>
+    </section>
+  </>;
+}

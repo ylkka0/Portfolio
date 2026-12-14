@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import ValonsarallaPage from './ValonsarallaPage';
 import VisualDesignPage from './VisualDesignPage';
+import ProjectCasePage from './ProjectCasePage';
 import { ArrowDown, ArrowUpRight, Braces, Check, ChevronDown, Code2, Github, Layers3, Mail, Workflow } from 'lucide-react';
 
 type Project = {
@@ -47,7 +48,7 @@ const projects: Project[] = [
     category: 'UX / DIGITAALISET PALVELUT',
     description: 'Ikääntyneiden digiasioinnin tukipalvelun prototyyppi ja verkkosivusto. Saavutettavuus ja asiakaslähtöinen suunnittelu.',
     technologies: ['Figma', 'WordPress', 'UX', 'Saavutettavuus'],
-    link: 'https://github.com/ylkka0/Portfolio/blob/main/SOITE%20Digipalvelut.md',
+    link: './soite.html',
     action: 'Projektin tiedot',
     illustration: 'soite',
     preview: 'https://github.com/user-attachments/assets/a9aced46-303d-44be-9c2f-c180c58654f0',
@@ -58,7 +59,7 @@ const projects: Project[] = [
     category: 'WEB / PALVELUMUOTOILU',
     description: 'Kolmen hengen tiimissä kehitetty WordPress-taideyhteisö. Käyttäjäymmärrys, SEO, analytiikka ja palvelun iterointi.',
     technologies: ['WordPress', 'SEO', 'Analytiikka', 'Palvelumuotoilu'],
-    link: 'https://github.com/ylkka0/Portfolio/blob/main/taidekupla.fi.md',
+    link: './taidekupla.html',
     action: 'Projektin tiedot',
     illustration: 'taide',
     preview: 'https://github.com/user-attachments/assets/322ee75e-afb3-4a62-ab62-b17da68679b7',
@@ -76,7 +77,7 @@ const projects: Project[] = [
   },
   {"number":"05","title":"Visual Design & UI","category":"GRAAFINEN SUUNNITTELU","description":"Kokoelma vektorigrafiikkaa: käyttöliittymää, typografiaa, kansisuunnittelua, mainoksia ja julisteita.","technologies":["Adobe Illustrator"],"link":"./visual-design.html","action":"Katso kaikki työt","illustration":"illustrator","preview":new URL("../Adobe Illustrator.imgs/Kurssitehtava 1_Lehtipainatus.png", import.meta.url).href,"short":"Graafinen suunnittelu"},
   {"number":"06","title":"Mpappa UI","category":"UI / PROTOTYYPPI","description":"Kuvitteellisen pelin käyttöliittymägrafiikkaa ja interaktiivinen Figma-prototyyppi.","technologies":["Figma","UI Design"],"link":"https://www.figma.com/proto/QtoQ1V1p8LAbF7n4c1X9dA/Mpappa?page-id=&node-id=4-6&starting-point-node-id=4%3A6&t=mQ1rwDTWHPIBbQIf-1","action":"Avaa Figma-prototyyppi","illustration":"mpappa","preview":new URL("./images/mpappa.webp", import.meta.url).href,"short":"Pelin käyttöliittymäprototyyppi"},
-  {"number":"07","title":"WoW Forever - Fishing Bot","category":"PYTHON / AUTOMAATIO","description":"Python-työpöytäsovellus, jossa yhdistyvät äänipohjainen tapahtumantunnistus ja automaatio. Tämähän on siis Blizzardin tukema luomus.","technologies":["Python","GUI","Tapahtumapohjainen ohjelmointi"],"link":"https://github.com/ylkka0/Portfolio/blob/main/WoW-Forever-Fishing-Bot.md","action":"Projektin tiedot","illustration":"fishing","preview":"https://github.com/user-attachments/assets/fa995d8b-78b1-4c7a-bb48-ed17cbe74607","short":"Python ja työpöytäautomaatio"},
+  {"number":"07","title":"WoW Forever - Fishing Bot","category":"PYTHON / AUTOMAATIO","description":"Python-työpöytäsovellus, jossa yhdistyvät äänipohjainen tapahtumantunnistus ja automaatio. Tämähän on siis Blizzardin tukema luomus.","technologies":["Python","GUI","Tapahtumapohjainen ohjelmointi"],"link":"./fishing-bot.html","action":"Projektin tiedot","illustration":"fishing","preview":"https://github.com/user-attachments/assets/fa995d8b-78b1-4c7a-bb48-ed17cbe74607","short":"Python ja työpöytäautomaatio"},
   {"number":"08","title":"Djatlov.exe","category":"PELIKEHITYS / UNITY","description":"Kahdeksan viikon yksilöprojektina Unitylla toteutettu 3D-kauhudemo.","technologies":["Unity"],"link":"https://ylkka0.itch.io/djatlovgame","action":"Tutustu demoon","illustration":"djatlov","preview":new URL("./images/djatlov-rajattu.png", import.meta.url).href,"short":"Unity-kauhudemo"},
   {"number":"09","title":"kasinonaata.com","category":"WEB-KEHITYS / KESKENERÄINEN","description":"Keskeneräinen verkkosivuston kehitysprojekti.","technologies":["Web-kehitys"],"link":"https://www.kasinonaata.com/","action":"Avaa sivusto","illustration":"kasinonaata","preview":new URL("./images/kasinonaata.webp", import.meta.url).href,"short":"Keskeneräinen verkkosivusto"},
 ];
@@ -206,7 +207,7 @@ function MasadeskPage() {
 
 function App() {
   const page = document.getElementById('root')?.dataset.page;
-  const isProjectPage = page === 'masadesk' || page === 'valonsaralla' || page === 'visual-design';
+  const isProjectPage = page === 'masadesk' || page === 'valonsaralla' || page === 'visual-design' || page === 'soite' || page === 'taidekupla' || page === 'fishing-bot';
   const homeAnchor = (id: string) => (isProjectPage ? './index.html' : '') + '#' + id;
   const [projectsOpen, setProjectsOpen] = useState(false);
   const [activeProject, setActiveProject] = useState(0);
@@ -232,7 +233,7 @@ function App() {
       </header>
 
       <main>
-        {page === "masadesk" ? <MasadeskPage /> : page === "valonsaralla" ? <ValonsarallaPage /> : page === "visual-design" ? <VisualDesignPage /> : <>
+        {page === "masadesk" ? <MasadeskPage /> : page === "valonsaralla" ? <ValonsarallaPage /> : page === "visual-design" ? <VisualDesignPage /> : page === "soite" || page === "taidekupla" || page === "fishing-bot" ? <ProjectCasePage page={page} /> : <>
         <section id="alku" className="hero container">
           <div className="hero-copy"><p style={{ fontSize: 13, color: "#FFFFFF", letterSpacing: "0.16em", marginBottom: 20 }}>AI FIRST</p><h1>Web Development.<br/>Digital Design.<br/>Modern SEO &amp; Marketing.</h1></div><a className="hero-scroll" href="#minusta">( &nbsp; scrollaa alas &nbsp; ) <ArrowDown size={12}/></a>
         </section>
