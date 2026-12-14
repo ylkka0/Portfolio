@@ -165,7 +165,6 @@ function MasadeskPage() {
                 <source src={new URL('./images/masadesk-demo.mp4', import.meta.url).href} type="video/mp4"/>
                 Selaimesi ei tue videon toistoa.
               </video>
-              <p className="case-caption">54 sekunnin toiminnallinen esittely.</p>
             </div>
             <div className="case-architecture">
               <h3>Miten ratkaisu toimii?</h3>
