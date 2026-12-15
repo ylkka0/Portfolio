@@ -240,7 +240,7 @@ function App() {
           <a className="info-nav-link" href={homeAnchor("minusta")} onClick={closeMenu}>Info</a>
         </nav>
         <div className="header-contact">
-          <a className="nav-contact" href="https://www.linkedin.com/in/matti-yli-hukka/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a className="nav-contact" href="https://www.linkedin.com/in/matti-yli-hukka/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><span className="linkedin-label">LinkedIn</span><svg className="linkedin-mobile-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52C22 2.68 21.31 2 20.45 2ZM8 19H5V9.5h3V19ZM6.5 8.2a1.7 1.7 0 1 1 0-3.4 1.7 1.7 0 0 1 0 3.4ZM19 19h-3v-4.6c0-1.1-.02-2.5-1.53-2.5-1.53 0-1.77 1.2-1.77 2.42V19h-3V9.5h2.88v1.3h.04a3.15 3.15 0 0 1 2.83-1.55C18.48 9.25 19 11.24 19 13.83V19Z"/></svg></a>
           <a className="mail-link" href="mailto:yli.hukka@gmail.com" aria-label="Lähetä sähköpostia" title="yli.hukka@gmail.com"><Mail size={19} strokeWidth={1.6}/></a>
         </div>
       </header>
