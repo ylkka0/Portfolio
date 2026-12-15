@@ -144,7 +144,7 @@
 .framework-aio{--framework-accent:#e5ad68}
 .framework-sxo{--framework-accent:#83c69a}
 .framework-code{font-size:23px;font-weight:600;letter-spacing:-.4px;color:var(--framework-accent)}
-.framework-content h4{font-size:17px;line-height:1.35;font-weight:500;margin:0 0 6px;color:#f3f4f5}
+.framework-content h4{font-size:17px;line-height:1.35;font-weight:500;margin:0 0 6px;color:var(--framework-accent)}
 .masadesk-case .framework-content p{margin:0;font-size:14px;line-height:1.65}
 .framework-content h5{font-size:12px;line-height:1.4;margin:8px 0 3px;font-weight:600;color:var(--framework-accent)}
 @media(max-width:680px){.framework-item{grid-template-columns:48px minmax(0,1fr);gap:12px;padding:14px 0 14px 12px}.framework-code{font-size:20px}.framework-content h4{font-size:16px}}
