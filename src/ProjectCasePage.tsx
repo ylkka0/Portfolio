@@ -13,7 +13,7 @@ const cases = {
     "title": "Soite - Tukea digiasiointiin",
     "color": "soite",
     "intro": "Keski-Pohjanmaan hyvinvointialueen ikääntyneille suunnatun digiasioinnin tukipalvelun prototyyppi ja verkkosivusto.",
-    "tech": "WordPress · Figma · UX · Palvelumuotoilu · Saavutettavuus · Käyttäjätestaus",
+    "tech": "WordPress · Figma · UI/UX · Palvelumuotoilu · Saavutettavuus · Käyttäjätestaus",
     "sections": [
       [
         "Projektin tavoite",
