@@ -31,7 +31,7 @@ export default function ValonsarallaPage() {
             <a className="project-link valonsaralla-website-link" href="https://valonsaralla.pages.dev/" target="_blank" rel="noopener noreferrer">Linkki verkkosivuille <ArrowUpRight size={17} aria-hidden="true"/></a>
             <h3>Projektin tavoite</h3>
             <p>Rakensin Huittisissa ja Satakunnassa toimivalle valokuvaajalle verkkosivuston, jonka löydettävyyttä voidaan kehittää perinteisien hakukoneiden lisäksi tekoälypohjaisissa hakupalveluissa.</p>
-            <p>Tavoitteena oli tehdä ratkaisuja kilpailija- ja hakudatan perusteella, valmistella tekninen SEO sekä dokumentoida lähtötilanne ennen varsinaista julkaisua.</p>
+            <p>Tavoitteena oli kehittää asiakkaan digitaalista löydettävyyttä kilpailija- ja hakudatan perusteella, toteuttaa teknisesti optimoitu verkkosivusto sekä rakentaa analytiikkaratkaisut hakunäkyvyyden ja asiakashankinnan seurantaan.</p>
           </div>
           <div className="case-example">
             <h3>Projekti numeroina</h3>
