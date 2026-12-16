@@ -40,6 +40,7 @@ const projects: Project[] = [
     link: './valonsaralla.html',
     action: 'Tutustu toteutukseen',
     illustration: 'valonsaralla',
+    preview: new URL('./images/valonsaralla-preview.webp', import.meta.url).href,
     short: 'Modern AI SEO & Intelligence',
   },
   {
