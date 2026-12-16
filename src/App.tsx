@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import ValonsarallaPage from './ValonsarallaPage';
+import McpSeoAgentPage from './McpSeoAgentPage';
 import VisualDesignPage from './VisualDesignPage';
 import ProjectCasePage from './ProjectCasePage';
 import { ArrowDown, ArrowUpRight, Braces, Check, ChevronDown, Code2, Github, Layers3, Mail, Workflow } from 'lucide-react';
@@ -42,6 +43,17 @@ const projects: Project[] = [
     illustration: 'valonsaralla',
     preview: new URL('./images/valonsaralla-preview.webp', import.meta.url).href,
     short: 'Modern AI SEO & Intelligence',
+  },
+  {
+    number: '11',
+    title: 'MCP SEO Agent',
+    category: 'AI / MCP / SEO / DATA',
+    description: 'Kehitteillä oleva tekoälyagentti, joka hyödyntää Google Search Consolen hakudataa SEO-analyysissä ja priorisoitujen kehitysehdotusten tuottamisessa. Valonsarallan jatkoprojekti.',
+    technologies: ['MCP', 'n8n', 'LLM', 'Google Search Console API', 'OAuth 2.0', 'JSON'],
+    link: './mcp-seo-agent.html',
+    action: 'Tutustu projektiin',
+    illustration: 'mcp-seo-agent',
+    short: 'AI-agentti & hakudata · Työn alla',
   },
   {
     number: '03',
@@ -107,6 +119,7 @@ function ProjectName({ project }: { project: Project }) {
 
 function ProjectVisual({ kind }: { kind: string }) {
   const project = projects.find(p => p.illustration === kind);
+  if (kind === 'mcp-seo-agent') return <div className="project-visual visual-mcp-agent" aria-label="MCP SEO Agentin suunniteltu arkkitehtuuri"><div className="mcp-mini-flow"><span>AI AGENT</span><span className="mcp-mini-arrow" aria-hidden="true">↕</span><strong>MCP</strong><span className="mcp-mini-arrow" aria-hidden="true">↕</span><span>SEARCH CONSOLE</span><small>KONSEPTI</small></div></div>;
   if (project?.preview) return <div className="project-visual visual-image"><img src={project.preview} alt={project.title + ' - projektikuva'}/></div>;
   if (project && !['masadesk','taide','soite','pilkki'].includes(kind)) return <div className="project-visual visual-simple"><span>{project.title}</span></div>;
   if (kind === 'masadesk') return (
@@ -221,7 +234,7 @@ function App() {
     return () => window.cancelAnimationFrame(frame);
   }, []);
 
-  const isProjectPage = page === 'masadesk' || page === 'valonsaralla' || page === 'visual-design' || page === 'soite' || page === 'taidekupla' || page === 'fishing-bot' || page === 'pilkki-1999' || page === 'djatlov' || page === 'mpappa';
+  const isProjectPage = page === 'masadesk' || page === 'mcp-seo-agent' || page === 'valonsaralla' || page === 'visual-design' || page === 'soite' || page === 'taidekupla' || page === 'fishing-bot' || page === 'pilkki-1999' || page === 'djatlov' || page === 'mpappa';
   const homeAnchor = (id: string) => (isProjectPage ? './index.html' : '') + '#' + id;
   const [projectsOpen, setProjectsOpen] = useState(false);
   const [activeProject, setActiveProject] = useState(0);
@@ -247,7 +260,7 @@ function App() {
       </header>
 
       <main>
-        {page === "masadesk" ? <MasadeskPage /> : page === "valonsaralla" ? <ValonsarallaPage /> : page === "visual-design" ? <VisualDesignPage /> : page === "soite" || page === "taidekupla" || page === "fishing-bot" || page === "pilkki-1999" || page === "djatlov" || page === "mpappa" ? <ProjectCasePage page={page} /> : <>
+        {page === "masadesk" ? <MasadeskPage /> : page === "valonsaralla" ? <ValonsarallaPage /> : page === "mcp-seo-agent" ? <McpSeoAgentPage /> : page === "visual-design" ? <VisualDesignPage /> : page === "soite" || page === "taidekupla" || page === "fishing-bot" || page === "pilkki-1999" || page === "djatlov" || page === "mpappa" ? <ProjectCasePage page={page} /> : <>
         <section id="alku" className="hero container">
           <div className="hero-copy"><p style={{ fontSize: 13, color: "#FFFFFF", letterSpacing: "0.16em", marginBottom: 20 }}>AI FIRST</p><h1>Web Development.<br/>Digital Design.<br/>Modern SEO &amp; Marketing.</h1></div><a className="hero-scroll" href="#minusta">( &nbsp; scrollaa alas &nbsp; ) <ArrowDown size={12}/></a>
         </section>
