@@ -70,9 +70,9 @@ export default function ValonsarallaPage() {
           </div>
           <ValonsarallaDashboard />
           <div className="case-architecture">
-            <h3>Tulokset &amp; vaikuttavuus</h3>
             <div className="valonsaralla-results">
               <div>
+                <h3>Tulokset &amp; vaikuttavuus</h3>
                 <p>Kärkitavaraa siis.</p>
                 <p>Kaikki 11 sisältösivua läpäisivät automatisoidun teknisen SEO-auditoinnin.</p>
                 <p>Google Analytics 4 ja Google Business Profile otettiin käyttöön osana asiakkaan digitaalisen näkyvyyden kehittämistä.</p>
@@ -80,7 +80,7 @@ export default function ValonsarallaPage() {
               </div>
               {lighthouseImage && <figure className="valonsaralla-lighthouse">
                 <a className="design-gallery-image" href={lighthouseImage} target="_blank" rel="noopener noreferrer"><img src={lighthouseImage} alt="PageSpeed Insights - mobiilitesti 15.12.2026: Performance, Accessibility, Best Practices ja SEO 100/100, Agent Readiness 3/3" loading="lazy" decoding="async"/></a>
-                <figcaption><a href={lighthouseImage} target="_blank" rel="noopener noreferrer">Lighthouse - mobiilitesti 15.12.2026 <ArrowUpRight size={17} aria-hidden="true"/></a></figcaption>
+                <figcaption><a href={lighthouseImage} target="_blank" rel="noopener noreferrer">Lighthouse testi <ArrowUpRight size={17} aria-hidden="true"/></a></figcaption>
               </figure>}
             </div>
           </div>
