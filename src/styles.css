@@ -357,12 +357,12 @@
 @media(max-width:680px){.bi-performance-report .bi-bar{grid-template-columns:minmax(82px,105px) minmax(0,1fr) 30px;gap:8px}.bi-performance-report .bi-performance-filters label{display:grid;gap:6px}.bi-performance-report .bi-performance-filters select{width:100%}}
 
 /* Results evidence alongside the project impact summary. */
-.valonsaralla-results{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:36px;align-items:start;margin-top:8px}
+.valonsaralla-results{display:grid;grid-template-columns:minmax(0,480px) minmax(0,320px);gap:clamp(28px,5vw,64px);align-items:start;margin-top:8px}
 .valonsaralla-results>div{min-width:0}
 .valonsaralla-results>div>p:first-child{margin-top:0}
 .valonsaralla-results>div>p:last-child{margin-bottom:0}
 .valonsaralla-results>div:only-child{grid-column:1/-1}
-.valonsaralla-lighthouse{margin:0;min-width:0;width:100%;max-width:320px;justify-self:end}
+.valonsaralla-lighthouse{margin:0;min-width:0;width:100%;max-width:320px;justify-self:start}
 .valonsaralla-lighthouse .design-gallery-image{aspect-ratio:auto}
 .valonsaralla-lighthouse img{display:block;width:100%;height:auto;object-fit:contain}
 .valonsaralla-lighthouse figcaption a{display:flex;align-items:center;gap:8px;font-size:13px;color:#c5ced5;margin-top:10px}
