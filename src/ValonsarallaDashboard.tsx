@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
-import { geo, prompts, keywords, seo } from './valonsarallaData';
+import { geo, prompts, keywords, seo, performanceBenchmark } from './valonsarallaData';
 
 type Bar = { label: string; value: number; display?: string };
 const number = (n: number) => n.toLocaleString('fi-FI', {maximumFractionDigits: 2});
@@ -9,13 +9,13 @@ const countBy = (values: string[]) => Object.entries(values.reduce<Record<string
 const platforms = [...new Set(geo.map(row=>row.platform))];
 const clusters = [...new Set(keywords.map(row=>row.cluster))];
 const evidence = [...new Set(keywords.map(row=>row.evidence))];
-const reportTitles = ['AI SEO Intelligence','Technical SEO Intelligence','Keyword Intelligence'];
+const reportTitles = ['AI SEO Intelligence','Technical SEO Intelligence','Keyword Intelligence','Performance & Agent Intelligence'];
 const screenshots = import.meta.glob<string>('./images/valonsaralla-*.webp', { eager: true, query: '?url', import: 'default' });
 const photos = [
   {title:reportTitles[0],file:'./images/valonsaralla-geo.webp'},
   {title:reportTitles[1],file:'./images/valonsaralla-technical.webp'},
   {title:reportTitles[2],file:'./images/valonsaralla-keywords.webp'},
-  {title:'Performance & Agent Intelligence',file:'./images/valonsaralla-performance.webp'},
+  {title:reportTitles[3],file:'./images/valonsaralla-performance.webp'},
 ];
 
 function Stat({label,value}: {label:string;value:string|number}) {
@@ -82,6 +82,41 @@ function KeywordReport() {
   </>;
 }
 
+const performanceMetrics = [
+  { key: 'performance', label: 'Performance' },
+  { key: 'accessibility', label: 'Accessibility' },
+  { key: 'bestPractices', label: 'Best Practices' },
+  { key: 'seo', label: 'SEO' },
+] as const;
+type PerformanceMetric = typeof performanceMetrics[number]['key'];
+
+function PerformanceReport() {
+  const [metric, setMetric] = useState<PerformanceMetric>('performance');
+  const current = performanceMetrics.find(item => item.key === metric)!;
+  const own = performanceBenchmark[0];
+  const rows = performanceBenchmark.flatMap(row => {
+    const score = row[metric];
+    return score === null ? [] : [{ label: row.business, value: score }];
+  }).sort((a,b) => b.value - a.value);
+  const missing = performanceBenchmark.filter(row => row[metric] === null).map(row => row.business);
+  return <div className="bi-performance-report">
+    <div className="bi-stats bi-performance-stats">
+      {performanceMetrics.map(item => <Stat key={item.key} label={item.label} value={own[item.key] ?? '–'}/>)}
+      <Stat label="Agent Readiness" value="3/3"/>
+    </div>
+    <div className="bi-filters bi-performance-filters">
+      <label>Vertailtava mittari
+        <select value={metric} onChange={e => setMetric(e.target.value as PerformanceMetric)}>
+          {performanceMetrics.map(item => <option key={item.key} value={item.key}>{item.label}</option>)}
+        </select>
+      </label>
+    </div>
+    <Bars title={'Mobile ' + current.label + ' - Competitive Benchmark'} rows={rows} max={100}/>
+    {missing.length > 0 && <p className="case-caption">Mittaus puuttuu: {missing.join(', ')}.</p>}
+    <p className="case-caption">PageSpeed Insights · Mobile Lab Data · Joulukuu 2026 · Ennen GA4-päivitystä</p>
+  </div>;
+}
+
 export default function ValonsarallaDashboard() {
   const [view,setView]=useState(0);
   const available=photos.filter(photo=>screenshots[photo.file]);
@@ -91,7 +126,7 @@ export default function ValonsarallaDashboard() {
     <div className="bi-dashboard">
       <div className="bi-tabs" role="group" aria-label="Valitse raporttinäkymä">{reportTitles.map((label,i)=><button type="button" key={label} aria-pressed={view===i} onClick={()=>setView(i)}>{label}</button>)}</div>
       <h4 className="bi-report-title">{reportTitles[view]}</h4>
-      {view===0?<GeoReport/>:view===1?<TechnicalReport/>:<KeywordReport/>}
+      {view===0?<GeoReport/>:view===1?<TechnicalReport/>:view===2?<KeywordReport/>:<PerformanceReport/>}
     </div>
     {available.length>0&&<div className="bi-originals"><h3>Alkuperäiset Power BI -raportit</h3><p>Kuvakaappaukset itse rakennetuista raporteista.</p><div className="bi-photo-grid">{available.map(photo=><figure key={photo.file}><a href={screenshots[photo.file]} target="_blank" rel="noopener noreferrer"><img src={screenshots[photo.file]} alt={photo.title+' - Power BI -raportti'} loading="lazy"/></a><figcaption style={{display:"flex",alignItems:"center",gap:8}}>{photo.title}<ArrowUpRight size={17} aria-hidden="true"/></figcaption></figure>)}</div></div>}
   </section>;

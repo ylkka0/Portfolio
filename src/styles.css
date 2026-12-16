@@ -345,3 +345,13 @@
 /* Four original BI reports in a balanced gallery; mobile remains single-column. */
 @media(min-width:681px){#valonsaralla .bi-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 #valonsaralla .valonsaralla-website-link{width:fit-content;margin:0 0 24px;gap:8px}
+
+/* Performance & Agent Intelligence uses the existing BI design system. */
+.bi-performance-report .bi-bars{max-height:none;overflow:visible;scrollbar-gutter:auto;padding-right:0}
+.bi-performance-report .bi-bar{grid-template-columns:minmax(105px,155px) minmax(0,1fr) 40px;gap:12px}
+.bi-performance-report .bi-track{height:12px}
+.bi-performance-report .bi-performance-filters label{display:flex;align-items:center;gap:16px}
+.bi-performance-report .bi-performance-filters select{flex:1;min-width:0;width:auto}
+.bi-performance-report .case-caption{margin-top:12px}
+@media(min-width:901px){.bi-performance-stats{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:680px){.bi-performance-report .bi-bar{grid-template-columns:minmax(82px,105px) minmax(0,1fr) 30px;gap:8px}.bi-performance-report .bi-performance-filters label{display:grid;gap:6px}.bi-performance-report .bi-performance-filters select{width:100%}}

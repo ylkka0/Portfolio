@@ -484,3 +484,12 @@ export const seo = [
     "mode": "Local preview"
   }
 ];
+
+// Recorded December 2026 mobile PageSpeed Insights benchmark, before GA4 update.
+// A null score is an unrecorded measurement, not a zero.
+export const performanceBenchmark = [
+  { business: 'Valonsaralla', performance: 100, accessibility: 100, bestPractices: 100, seo: 100 },
+  { business: 'Jasmine Grahn', performance: 87, accessibility: 82, bestPractices: 100, seo: 100 },
+  { business: 'Janika Salmi', performance: 72, accessibility: 71, bestPractices: 100, seo: 100 },
+  { business: 'AaVekellari', performance: 57, accessibility: 87, bestPractices: 77, seo: null },
+];

@@ -7,7 +7,7 @@ const metrics = [
   ['10/10', 'Sivua läpäisi paikallisen SEO-tarkistuksen'],
   ['8', 'Dokumentoitua AI-hakutestiä'],
   ['37', 'Avainsanaa ja kysymysaihetta'],
-  ['3', 'Power BI -raporttisivua'],
+  ['4', 'Power BI -raporttisivua'],
 ];
 
 const framework = [
