@@ -29,7 +29,7 @@ const projects: Project[] = [
     link: './mcp-seo-agent.html',
     action: 'Tutustu projektiin',
     illustration: 'mcp-seo-agent',
-    short: 'AI-agentti & hakudata · Työn alla',
+    short: 'AI-agentti & hakudata',
   },
   {
     number: '01',
