@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUpRight } from 'lucide-react';
+import { ArrowDown } from 'lucide-react';
 
 const phases = [
   ['Projektin määrittely', 'Tavoitteet, rajaus ja arkkitehtuuri'],
@@ -51,7 +51,6 @@ export default function McpSeoAgentPage() {
           <h1><span className="project-name" data-project="mcp-seo-agent">MCP SEO Agent</span> - AI-powered Search Intelligence &amp; SEO Optimization</h1>
           <p>Tekoälyagentti todellisen hakukonedatan analysointiin ja SEO-kehitysehdotuksiin.</p>
           <p className="case-technologies">MCP · n8n · LLM · Google Search Console API · OAuth 2.0 · JSON</p>
-          <a className="project-link mcp-related" href="./valonsaralla.html">Valonsarallan jatkoprojekti <ArrowUpRight size={17} aria-hidden="true"/></a>
           <h3>Projektin tavoite</h3>
           <p>Tavoitteena on rakentaa tekoälyagentti, joka hyödyntää MCP-protokollaa (Model Context Protocol), hakee oikeaa hakukonedataa Valonsarallan verkkosivustosta, analysoi sitä ja tuottaa perusteltuja SEO-kehitysehdotuksia.</p>
           <p>Pelkkään chatbot-keskusteluun perustuvan SEO-neuvonnan sijaan agentin on tarkoitus hyödyntää todellista liiketoimintadataa omassa analyysissaan.</p>

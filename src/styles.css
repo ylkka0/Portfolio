@@ -370,7 +370,7 @@
 
 
 /* MCP SEO Agent — concept project, scoped to its own page and preview. */
-.project-name[data-project="mcp-seo-agent"]{color:#82b5e3}
+.project-name[data-project="mcp-seo-agent"]{color:#f8c10d}
 .projects-grid>.project-card>.visual-mcp-agent,.dropdown-preview .visual-mcp-agent{background:#151f29;border:1px solid #82b5e32b}
 .mcp-mini-flow{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:#c5ced5;text-align:center;padding:8px;line-height:1.15;font-size:10px;letter-spacing:.7px}
 .mcp-mini-flow strong{font:500 27px/1 Arial;color:#82b5e3}
@@ -423,3 +423,6 @@
 .mcp-phase-status{font-size:12px;color:#aebcc6;white-space:nowrap}
 .mcp-phase-current .mcp-phase-status,.mcp-phase-current h4{color:var(--mcp-accent)}
 @media(max-width:680px){.mcp-capabilities,.mcp-tech-grid{grid-template-columns:1fr}.mcp-arch-tools{grid-template-columns:repeat(2,minmax(0,1fr))}.mcp-demo .case-panel-body{padding:18px}.mcp-phases li{grid-template-columns:32px minmax(0,1fr);gap:4px 10px}.mcp-phase-status{grid-column:2}.mcp-mini-flow{font-size:8px;gap:2px}.mcp-mini-flow strong{font-size:20px}.mcp-mini-flow small{font-size:7px}}
+
+/* Allow a project without a preview to use its full card width. */
+.projects-grid>.project-card:not(:has(>.project-visual))>.project-info{grid-column:1/-1}

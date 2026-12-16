@@ -21,6 +21,17 @@ type Project = {
 
 const projects: Project[] = [
   {
+    number: '11',
+    title: 'MCP SEO Agent',
+    category: 'AI / MCP / SEO / DATA',
+    description: 'Kehitteillä oleva tekoälyagentti, joka hyödyntää Google Search Consolen hakudataa SEO-analyysissä ja priorisoitujen kehitysehdotusten tuottamisessa.',
+    technologies: ['MCP', 'n8n', 'LLM', 'Google Search Console API', 'OAuth 2.0', 'JSON'],
+    link: './mcp-seo-agent.html',
+    action: 'Tutustu projektiin',
+    illustration: 'mcp-seo-agent',
+    short: 'AI-agentti & hakudata · Työn alla',
+  },
+  {
     number: '01',
     title: 'Masadesk',
     category: 'AI / AUTOMAATIO / API',
@@ -43,17 +54,6 @@ const projects: Project[] = [
     illustration: 'valonsaralla',
     preview: new URL('./images/valonsaralla-preview.webp', import.meta.url).href,
     short: 'Modern AI SEO & Intelligence',
-  },
-  {
-    number: '11',
-    title: 'MCP SEO Agent',
-    category: 'AI / MCP / SEO / DATA',
-    description: 'Kehitteillä oleva tekoälyagentti, joka hyödyntää Google Search Consolen hakudataa SEO-analyysissä ja priorisoitujen kehitysehdotusten tuottamisessa. Valonsarallan jatkoprojekti.',
-    technologies: ['MCP', 'n8n', 'LLM', 'Google Search Console API', 'OAuth 2.0', 'JSON'],
-    link: './mcp-seo-agent.html',
-    action: 'Tutustu projektiin',
-    illustration: 'mcp-seo-agent',
-    short: 'AI-agentti & hakudata · Työn alla',
   },
   {
     number: '03',
@@ -119,7 +119,7 @@ function ProjectName({ project }: { project: Project }) {
 
 function ProjectVisual({ kind }: { kind: string }) {
   const project = projects.find(p => p.illustration === kind);
-  if (kind === 'mcp-seo-agent') return <div className="project-visual visual-mcp-agent" aria-label="MCP SEO Agentin suunniteltu arkkitehtuuri"><div className="mcp-mini-flow"><span>AI AGENT</span><span className="mcp-mini-arrow" aria-hidden="true">↕</span><strong>MCP</strong><span className="mcp-mini-arrow" aria-hidden="true">↕</span><span>SEARCH CONSOLE</span><small>KONSEPTI</small></div></div>;
+  if (kind === 'mcp-seo-agent') return null;
   if (project?.preview) return <div className="project-visual visual-image"><img src={project.preview} alt={project.title + ' - projektikuva'}/></div>;
   if (project && !['masadesk','taide','soite','pilkki'].includes(kind)) return <div className="project-visual visual-simple"><span>{project.title}</span></div>;
   if (kind === 'masadesk') return (
