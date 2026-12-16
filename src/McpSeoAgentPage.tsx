@@ -38,7 +38,7 @@ export default function McpSeoAgentPage() {
         </section>
         <section className="case-architecture" aria-labelledby="mcp-progress">
           <h3 id="mcp-progress">Projektin eteneminen</h3>
-          <div className="mcp-progress-header"><span>Projektin edistyminen</span><strong>{completed}/{phases.length}</strong></div>
+          <div className="mcp-progress-header" style={{ justifyContent: "flex-end" }}><strong>{completed}/{phases.length}</strong></div>
           <progress className="mcp-progress" value={completed} max={phases.length} aria-label="Projektin valmiit vaiheet"/>
           <ol className="mcp-phases">{phases.map(([title,detail],i)=><li className={i===completed?'mcp-phase-current':''} key={title}><span className="mcp-phase-number">{String(i+1).padStart(2,'0')} /</span><div><h4>{title}</h4><p>{detail}</p></div><span className="mcp-phase-status">{i<completed?'Valmis':i===completed?'Käynnissä':'Tulossa'}</span></li>)}</ol>
         </section>
