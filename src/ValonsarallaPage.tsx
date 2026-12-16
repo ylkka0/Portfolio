@@ -103,7 +103,7 @@ export default function ValonsarallaPage() {
               </p>
             </div>
           </section>
-          <p className="case-disclaimer">Julkaisua edeltävä analyysi ja toteutus. Hakusijoitusten, orgaanisen liikenteen tai myynnin kasvua ei ole osoitettu.</p>
+          <p className="case-disclaimer">Hakusijoitusten, orgaanisen liikenteen tai myynnin kasvua ei ole osoitettu.</p>
         </div>
       </section>
     </>
