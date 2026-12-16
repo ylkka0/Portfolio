@@ -18,38 +18,18 @@ const capabilities = [
   'Riittämättömän datan ja analyysin epävarmuuden tunnistaminen.',
 ];
 
-const tools = ['get_search_performance()', 'get_keyword_data()', 'get_page_performance()', 'compare_periods()'];
-
 export default function McpSeoAgentPage() {
   const completed = 0;
   return <>
     <div className="container case-back"><a href="./#projektit">← Takaisin</a></div>
     <section id="mcp-seo-agent" className="section case-section">
       <div className="container case-layout masadesk-case mcp-case">
-        <div className="case-intro">
+        <div className="case-intro" style={{ gridColumn: "1 / -1", maxWidth: 760 }}>
           <h1><span className="project-name" data-project="mcp-seo-agent">MCP SEO Agent</span> - AI-powered Search Intelligence &amp; SEO Optimization</h1>
           <p>Tekoälyagentti todellisen hakukonedatan analysointiin ja SEO-kehitysehdotuksiin.</p>
           <h3>Projektin tavoite</h3>
           <p>Tavoitteena on rakentaa tekoälyagentti, joka hyödyntää MCP-protokollaa (Model Context Protocol), hakee oikeaa hakukonedataa Google Search Consolesta, analysoi sitä ja tuottaa perusteltuja SEO-kehitysehdotuksia.</p>
           <p>Pelkkään chatbot-keskusteluun perustuvan SEO-neuvonnan sijaan agentin on tarkoitus hyödyntää todellista liiketoimintadataa omassa analyysissaan.</p>
-        </div>
-        <div className="case-example mcp-demo">
-          <div className="case-panel">
-            <div className="case-panel-head"><span>MCP SEO AGENT</span><span>DEMOKONSEPTI</span></div>
-            <div className="case-panel-body">
-              <span className="terminal-label">ANALYYSIPYYNTÖ</span>
-              <p className="mcp-demo-question">Mitä verkkosivuston hakukonenäkyvyydessä kannattaisi kehittää seuraavaksi?</p>
-              <span className="terminal-label">SUUNNITELLUT TYÖKALUKUTSUT</span>
-              <div className="mcp-tool-list">{tools.map(tool => <code key={tool}>{tool}</code>)}</div>
-              <span className="terminal-label">AGENTIN ANALYYSIRAPORTTI</span>
-              <div className="mcp-demo-results">
-                <div><h4>Avainsanamahdollisuudet</h4><p>Hakusanat, joilla on näyttökertoja mutta vähän klikkauksia.</p></div>
-                <div><h4>Sisällön optimointi</h4><p>Dataan perustuvat ehdotukset palvelusivujen kehittämiseen.</p></div>
-                <div><h4>Priorisoitu toimintasuunnitelma</h4><p>Toimenpiteet, perustelut, arvioitu vaikutus ja analyysin epävarmuus.</p></div>
-              </div>
-            </div>
-          </div>
-          <p className="case-caption">Havainnollistava käyttöliittymä – ei vielä toteutettu agentti eikä mitattuja tuloksia.</p>
         </div>
         <section className="case-architecture" aria-labelledby="mcp-capabilities">
           <h3 id="mcp-capabilities">Mitä agentti osaa?</h3>
