@@ -29,6 +29,7 @@ const projects: Project[] = [
     link: './mcp-seo-agent.html',
     action: 'Tutustu projektiin',
     illustration: 'mcp-seo-agent',
+    preview: new URL('./images/mcp-seo-agent-preview.webp', import.meta.url).href,
     short: 'AI-agentti & hakudata',
   },
   {
@@ -119,7 +120,6 @@ function ProjectName({ project }: { project: Project }) {
 
 function ProjectVisual({ kind }: { kind: string }) {
   const project = projects.find(p => p.illustration === kind);
-  if (kind === 'mcp-seo-agent') return null;
   if (project?.preview) return <div className="project-visual visual-image"><img src={project.preview} alt={project.title + ' - projektikuva'}/></div>;
   if (project && !['masadesk','taide','soite','pilkki'].includes(kind)) return <div className="project-visual visual-simple"><span>{project.title}</span></div>;
   if (kind === 'masadesk') return (
