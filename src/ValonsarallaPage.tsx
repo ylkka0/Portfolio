@@ -18,6 +18,8 @@ const framework = [
   { code: 'SXO', title: 'Search Experience Optimization', subtitle: 'Käyttäjäkokemus, asiakkaan palvelupolku ja konversiot.', next: 'Suorituskyvyn ja käyttäjäkokemuksen optimointi sekä yhteydenottojen ja konversioiden mittaaminen.' },
 ];
 
+const lighthouseImage = import.meta.glob<string>('./images/valonsaralla-lighthouse.webp', { eager: true, query: '?url', import: 'default' })['./images/valonsaralla-lighthouse.webp'];
+
 export default function ValonsarallaPage() {
   return (
     <>
@@ -69,7 +71,18 @@ export default function ValonsarallaPage() {
           <ValonsarallaDashboard />
           <div className="case-architecture">
             <h3>Tulokset &amp; vaikuttavuus</h3>
-            <p>Tulossa kun dataa on kerätty tarpeeksi.</p>
+            <div className="valonsaralla-results">
+              <div>
+                <p>Kärkitavaraa siis.</p>
+                <p>Kaikki 11 sisältösivua läpäisivät automatisoidun teknisen SEO-auditoinnin.</p>
+                <p>Google Analytics 4 ja Google Business Profile otettiin käyttöön osana asiakkaan digitaalisen näkyvyyden kehittämistä.</p>
+                <p>Orgaanisen hakunäkyvyyden, tekoälyhakujen ja asiakashankinnan vaikuttavuuden mittaaminen jatkuu datan kertyessä.</p>
+              </div>
+              {lighthouseImage && <figure className="valonsaralla-lighthouse">
+                <a className="design-gallery-image" href={lighthouseImage} target="_blank" rel="noopener noreferrer"><img src={lighthouseImage} alt="PageSpeed Insights - mobiilitesti 15.12.2026: Performance, Accessibility, Best Practices ja SEO 100/100, Agent Readiness 3/3" loading="lazy" decoding="async"/></a>
+                <figcaption><a href={lighthouseImage} target="_blank" rel="noopener noreferrer">Lighthouse - mobiilitesti 15.12.2026 <ArrowUpRight size={17} aria-hidden="true"/></a></figcaption>
+              </figure>}
+            </div>
           </div>
           <section className="case-architecture" aria-labelledby="google-ai-update">
             <h3 id="google-ai-update"><span style={{color:'#4285F4'}}>G</span><span style={{color:'#EA4335'}}>o</span><span style={{color:'#FBBC05'}}>o</span><span style={{color:'#4285F4'}}>g</span><span style={{color:'#34A853'}}>l</span><span style={{color:'#EA4335'}}>e</span> AI Search - päivitys 12/2026</h3>
