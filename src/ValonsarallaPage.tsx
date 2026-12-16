@@ -30,7 +30,7 @@ export default function ValonsarallaPage() {
             <h1><span className="case-title-name valonsaralla-title-name project-name" data-project="valonsaralla">Valonsaralla</span> - <span className="case-title-subtitle valonsaralla-title-subtitle">Modern AI SEO &amp; Intelligence</span></h1>
             <p>Asiakasprojekti, jossa yhdistyvät verkkosivuston kehitys, hakukoneoptimointi, tekoälyhaut ja data-analytiikka.</p>
             <p className="case-technologies">Astro · TypeScript · Python · SEO · GEO · AEO · Power BI · Cloudflare Pages</p>
-            <a className="project-link valonsaralla-website-link" href="https://valonsaralla.pages.dev/" target="_blank" rel="noopener noreferrer">Linkki verkkosivuille <ArrowUpRight size={17} aria-hidden="true"/></a>
+            <a className="project-link valonsaralla-website-link" href="https://valonsaralla.pages.dev/" target="_blank" rel="noopener noreferrer">Linkki verkkosivuille</a>
             <h3>Projektin tavoite</h3>
             <p>Rakensin Huittisissa ja Satakunnassa toimivalle valokuvaajalle verkkosivuston, jonka löydettävyyttä voidaan kehittää perinteisien hakukoneiden lisäksi tekoälypohjaisissa hakupalveluissa.</p>
             <p>Tavoitteena oli kehittää asiakkaan digitaalista löydettävyyttä kilpailija- ja hakudatan perusteella, toteuttaa teknisesti optimoitu verkkosivusto sekä rakentaa analytiikkaratkaisut hakunäkyvyyden ja asiakashankinnan seurantaan.</p>

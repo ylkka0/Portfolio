@@ -344,7 +344,7 @@
 
 /* Four original BI reports in a balanced gallery; mobile remains single-column. */
 @media(min-width:681px){#valonsaralla .bi-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-#valonsaralla .valonsaralla-website-link{width:fit-content;margin:0 0 24px;gap:8px}
+#valonsaralla .valonsaralla-website-link{width:fit-content;margin:0 0 24px;color:#83a8f5;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 
 /* Performance & Agent Intelligence uses the existing BI design system. */
 .bi-performance-report .bi-bars{max-height:none;overflow:visible;scrollbar-gutter:auto;padding-right:0}
