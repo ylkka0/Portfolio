@@ -15,6 +15,7 @@ const photos = [
   {title:reportTitles[0],file:'./images/valonsaralla-geo.webp'},
   {title:reportTitles[1],file:'./images/valonsaralla-technical.webp'},
   {title:reportTitles[2],file:'./images/valonsaralla-keywords.webp'},
+  {title:'Performance & Agent Intelligence',file:'./images/valonsaralla-performance.webp'},
 ];
 
 function Stat({label,value}: {label:string;value:string|number}) {

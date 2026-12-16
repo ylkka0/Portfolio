@@ -341,3 +341,7 @@
 @media(max-width:380px){
   .site-header .brand-symbol{font-size:18px}
 }
+
+/* Four original BI reports in a balanced gallery; mobile remains single-column. */
+@media(min-width:681px){#valonsaralla .bi-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#valonsaralla .valonsaralla-website-link{width:fit-content;margin:0 0 24px;gap:8px}
