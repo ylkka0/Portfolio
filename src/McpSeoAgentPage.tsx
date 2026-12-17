@@ -19,7 +19,7 @@ const capabilities = [
 ];
 
 export default function McpSeoAgentPage() {
-  const completed = 0;
+  const completed = 1;
   return <>
     <div className="container case-back"><a href="./#projektit">← Takaisin</a></div>
     <section id="mcp-seo-agent" className="section case-section">
