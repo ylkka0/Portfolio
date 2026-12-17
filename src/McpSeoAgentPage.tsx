@@ -1,3 +1,5 @@
+import { Check } from 'lucide-react';
+
 const phases = [
   ['Projektin määrittely', 'Tavoitteet, rajaus ja arkkitehtuuri'],
   ['Google Search Console API', 'Autentikointi ja ensimmäinen datahaku'],
@@ -40,7 +42,7 @@ export default function McpSeoAgentPage() {
           <h3 id="mcp-progress">Projektin eteneminen</h3>
           <div className="mcp-progress-header" style={{ justifyContent: "flex-end" }}><strong>{completed}/{phases.length}</strong></div>
           <progress className="mcp-progress" value={completed} max={phases.length} aria-label="Projektin valmiit vaiheet"/>
-          <ol className="mcp-phases">{phases.map(([title,detail],i)=><li className={i===completed?'mcp-phase-current':''} key={title}><span className="mcp-phase-number">{String(i+1).padStart(2,'0')} /</span><div><h4>{title}</h4><p>{detail}</p></div><span className="mcp-phase-status" style={i<completed ? { fontWeight: 700 } : undefined}>{i<completed?'Valmis':i===completed?'Käynnissä':'Tulossa'}</span></li>)}</ol>
+          <ol className="mcp-phases">{phases.map(([title,detail],i)=><li className={i===completed?'mcp-phase-current':''} key={title}><span className="mcp-phase-number">{String(i+1).padStart(2,'0')} /</span><div><h4>{title}</h4><p>{detail}</p></div><span className="mcp-phase-status">{i<completed?<Check size={18} strokeWidth={2.8} style={{ color: '#4eb76d', display: 'block' }} role="img" aria-label="Valmis"/>:i===completed?'Käynnissä':'Tulossa'}</span></li>)}</ol>
         </section>
       </div>
     </section>
