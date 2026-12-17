@@ -98,7 +98,7 @@ const projects: Project[] = [
 
 const stack = [
   { title: 'Kehitys', items: 'TypeScript · JavaScript · HTML · CSS · Python · C# · React · Git · GitHub · REST API · Cloudflare' },
-  { title: 'Automaatio & AI', items: 'n8n · Power Automate · RPA · LLM · Ollama · Docker · Freshdesk · API-integraatiot · Prompt Engineering · AI-agentit' },
+  { title: 'Automaatio & AI', items: 'n8n · Power Automate · RPA · LLM · Ollama · Docker · Freshdesk · API-integraatiot · Prompt Development · AI-agentit' },
   { title: 'Data & Business Intelligence', items: 'Power BI · Excel · SQL · Pandas · Power Query · ETL · Datamallinnus · Datan visualisointi' },
   { title: 'Digitaalinen liiketoiminta & Design', items: 'WordPress · Shopify · Figma · Adobe Creative Cloud · UI/UX · Palvelumuotoilu · Saavutettavuus · CRM' },
   { title: 'Digitaalinen markkinointi', items: 'SEO · GEO · AEO · Technical SEO · Google Analytics 4 · Google Search Console · Avainsanatutkimus · Kilpailija-analyysi · Sisältöstrategia · CRO' },
